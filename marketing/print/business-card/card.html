@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dance On Time business card</title>
+<!--
+  Print file. Trim 3.5in x 2in, 0.125in bleed on every side, so each page is
+  3.75in x 2.25in. Page 1 is the front, page 2 the back. Keep type inside the
+  safe area, 0.125in in from the trim edge.
+  Build: see README.md in this folder.
+-->
+<style>
+  @font-face {
+    font-family: 'Playfair Display';
+    font-weight: 400 900;
+    src: url('../../../assets/fonts/playfair-display.woff2') format('woff2');
+  }
+  @page { size: 3.75in 2.25in; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 3.75in; }
+  body {
+    font-family: Helvetica, Arial, sans-serif;
+    color: #2f2f41;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page {
+    position: relative;
+    width: 3.75in; height: 2.25in;
+    overflow: hidden;
+    page-break-after: always;
+    break-after: page;
+  }
+  .page:last-child { page-break-after: auto; break-after: auto; }
+  /* Trim box: 0.125in in from the page edge. Safe area: 0.125in further in. */
+  .trim { position: absolute; inset: 0.125in; }
+  .safe { position: absolute; inset: 0.25in; }
+
+  .mark {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    line-height: 0.95;
+    letter-spacing: -0.005em;
+  }
+  .mark b { font-weight: 700; color: #e5261f; }
+  .caps {
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+  .dot {
+    display: inline-block; width: 2.2pt; height: 2.2pt; border-radius: 50%;
+    background: #e5261f; vertical-align: middle; margin: 0 0.07in;
+    position: relative; top: -0.5pt;
+  }
+
+  /* ---------- Front: white stock, contact details ---------- */
+  .front { background: #fff; }
+  .front .frame {
+    position: absolute; inset: 0.25in;
+    border: 0.5pt solid #e5261f;
+  }
+  .front .safe {
+    inset: 0.25in;
+    padding: 0.15in 0.17in 0.14in;
+    display: flex; flex-direction: column;
+  }
+  .front .mark { font-size: 24pt; }
+  .front .dot { margin: 0 0.055in; }
+  .front .slogan {
+    margin-top: 0.06in;
+    font-family: 'Playfair Display', serif;
+    font-size: 8pt; font-weight: 500;
+    color: #5c5a5a;
+  }
+  .front .who { margin-top: auto; }
+  .front .name { font-size: 8.5pt; letter-spacing: 0.16em; }
+  .front .role {
+    margin-top: 0.035in;
+    font-size: 6pt; color: #5c5a5a; letter-spacing: 0.2em;
+  }
+  .front .reach {
+    margin-top: 0.085in; padding-top: 0.075in;
+    border-top: 0.5pt solid #f88379;
+    font-size: 6.9pt; font-weight: 500; letter-spacing: 0.02em;
+    white-space: nowrap;
+  }
+  .front .reach strong { font-weight: 700; }
+
+  /* ---------- Back: navy flood, services, QR ---------- */
+  .back { background: #2f2f41; color: #fff; }
+  .back .safe {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 0.8in;
+    column-gap: 0.18in;
+    align-items: center;
+  }
+  .back .mark { font-size: 21pt; }
+  .back .mark b { color: #f88379; }
+  .back .rule { width: 0.5in; height: 1.5pt; background: #e5261f; margin: 0.1in 0 0.09in; }
+  .back ul { list-style: none; }
+  .back li {
+    font-size: 6.1pt; letter-spacing: 0.2em; font-weight: 700;
+    text-transform: uppercase; line-height: 1.75;
+  }
+  .back .scan { text-align: center; }
+  .back .qr {
+    background: #fff; padding: 0.055in; border-radius: 0.03in;
+    width: 0.8in; height: 0.8in;
+  }
+  .back .qr img { display: block; width: 100%; height: 100%; }
+  .back .url {
+    margin-top: 0.06in;
+    font-size: 6pt; font-weight: 700; letter-spacing: 0.06em; color: #fff;
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+
+<section class="page front">
+  <div class="frame"></div>
+  <div class="safe">
+    <p class="mark">Dance <b>On</b> Time</p>
+    <p class="slogan">Your Celebration, Beautifully Danced</p>
+
+    <div class="who">
+      <p class="name caps">Russell Fair</p>
+      <p class="role caps">Founder &amp; Lead Instructor</p>
+      <p class="reach"><strong>404-954-0429</strong><span class="dot"></span>russ@danceontime.com<span class="dot"></span>danceontime.com</p>
+    </div>
+  </div>
+</section>
+
+<section class="page back">
+  <div class="safe">
+    <div>
+      <p class="mark">Dance<br><b>On</b> Time</p>
+      <div class="rule"></div>
+      <ul>
+        <li>Dance Lessons</li>
+        <li>DJ Services</li>
+        <li>Dance Floor Rental</li>
+        <li>Event Planning</li>
+        <li>Event Photography</li>
+      </ul>
+    </div>
+    <div class="scan">
+      <div class="qr"><img src="qr.svg" alt="QR code for danceontime.com"></div>
+      <p class="url">danceontime.com</p>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
