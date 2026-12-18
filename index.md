@@ -8,6 +8,6 @@ intro_image_hide_on_mobile: true
 show_call_box: true
 ---
 
-# Make Your Epic Dance Party Happen
+# Your Celebration, Beautifully Danced
 
 Your celebration deserves to be unforgettable. Whether it's your wedding, anniversary, or special event, Dance On Time brings together expert instruction, professional DJ services, and stunning portable dance floors to create the perfect dance experience.
