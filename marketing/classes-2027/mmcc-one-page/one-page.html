@@ -11,14 +11,15 @@
 <style>
   @font-face { font-family: 'Playfair Display'; font-weight: 400; src: url('../../../assets/fonts/playfair-display.woff2') format('woff2'); }
   @page { size: 8.5in 11in; margin: 0; }
-  :root { --red: #e5261f; --navy: #2f2f41; --coral: #f88379; --grey: #5c5a5a; }
+  /* Printer friendly: black and grey line art only, no filled backgrounds. */
+  :root { --red: #000; --navy: #000; --coral: #000; --grey: #444; }
   * { box-sizing: border-box; margin: 0; padding: 0; font-synthesis: none; }
   body { width: 8.5in; height: 11in; padding: 0.6in 0.7in 0.55in; overflow: hidden; display: flex; flex-direction: column;
     font-family: Helvetica, Arial, sans-serif; font-size: 10.5pt; line-height: 1.42; color: var(--navy);
     -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .serif { font-family: 'Playfair Display', serif; font-weight: 400; }
   .caps { font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; }
-  header { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 0.12in; border-bottom: 1.5pt solid var(--red); }
+  header { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 0.12in; border-bottom: 1pt solid #000; }
   .mark { font-size: 20pt; line-height: 1; }
   .mark b { font-weight: 400; color: var(--red); }
   header .caps { font-size: 7.5pt; color: var(--grey); }
@@ -27,18 +28,18 @@
   .lead { margin-top: 0.1in; font-size: 11.5pt; max-width: 6.6in; }
   h2 { font-size: 7.5pt; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--red); margin: 0.24in 0 0.08in; }
   .classes { display: grid; grid-template-columns: 1fr 1fr; gap: 0.16in; }
-  .class { background: var(--navy); color: #fff; border-radius: 0.07in; padding: 0.16in 0.19in 0.17in; }
-  .class .time { font-size: 7.5pt; color: var(--coral); }
+  .class { border: 1pt solid #000; border-radius: 0.07in; padding: 0.16in 0.19in 0.17in; }
+  .class .time { font-size: 7.5pt; color: var(--grey); }
   .class h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 17pt; line-height: 1.1; margin: 0.05in 0 0.06in; }
   .class p { font-size: 9.8pt; line-height: 1.4; }
   table { width: 100%; border-collapse: collapse; }
-  th, td { text-align: left; vertical-align: top; padding: 0.055in 0; border-bottom: 0.5pt solid #d9d6d6; }
+  th, td { text-align: left; vertical-align: top; padding: 0.055in 0; border-bottom: 0.5pt solid #999; }
   th { width: 1.25in; font-size: 7.5pt; letter-spacing: 0.18em; text-transform: uppercase; color: var(--grey); padding-top: 0.075in; }
   .two { display: grid; grid-template-columns: 1.05fr 1fr; column-gap: 0.4in; }
   ul { list-style: none; }
   li { padding-left: 0.17in; position: relative; margin-bottom: 0.05in; }
-  li::before { content: ""; position: absolute; left: 0; top: 0.48em; width: 4pt; height: 4pt; border-radius: 50%; background: var(--red); }
-  .blurb { border-left: 2pt solid var(--coral); padding: 0.02in 0 0.02in 0.14in; font-size: 10pt; }
+  li::before { content: ""; position: absolute; left: 0; top: 0.44em; width: 4pt; height: 4pt; border-radius: 50%; border: 0.8pt solid #000; }
+  .blurb { border-left: 1pt solid #000; padding: 0.02in 0 0.02in 0.14in; font-size: 10pt; }
   footer { margin-top: auto; padding-top: 0.13in; border-top: 0.5pt solid var(--coral); display: flex; justify-content: space-between; align-items: flex-end; }
   footer .who { font-size: 10pt; }
   footer .who strong { font-size: 11.5pt; }
