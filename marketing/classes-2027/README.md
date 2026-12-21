@@ -8,6 +8,7 @@ Everything for the Thursday classes that start January 7, 2027. **All drafts: no
 | [poster/](poster/) | Window poster: `thursday-classes-letter.pdf` (8.5 x 11in) and `thursday-classes-tabloid.pdf` (11 x 17in), each with 0.125in bleed. Proofs in `poster/proofs/` |
 | [social-posts.md](social-posts.md) | Facebook and Instagram posts with a dated posting calendar |
 | [social/](social/) | `thursday-classes-square.png` (1080 x 1080) and `thursday-classes-story.png` (1080 x 1920) |
+| [mmcc-one-page/](mmcc-one-page/) | `mmcc-one-page.pdf`: one printable page to present to the MMCC (classes, details, what we ask of them). Rebuild with `./mmcc-one-page/build.sh` |
 | [mmcc-listings.md](mmcc-listings.md) | Calendar, newsletter and social copy to send to MMCC |
 
 Rebuild after editing `poster/poster.html` or `social/*.html`:
