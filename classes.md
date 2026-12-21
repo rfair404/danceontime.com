@@ -38,6 +38,11 @@ Perfect for couples preparing for their big day!
 - Custom pricing based on group size
 - Great for family celebrations or bridal parties
 
+### Weekly Group Classes
+- Swing and Two Step at 7:00 PM and Country Line Dancing at 8:00 PM, every Thursday
+- At The Hall on Foster, behind the Madison-Morgan Cultural Center (MMCC)
+- [See the 2027 class schedule](/schedule/)
+
 ## Lesson Locations
 
 ### In-Studio

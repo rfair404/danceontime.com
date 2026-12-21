@@ -1,0 +1,53 @@
+# Weekly group class roster and workshops. Rendered by schedule.md.
+# Facts come from Russell. Leave a field blank rather than guess:
+# a blank price, series, date or start date is simply not shown on the site.
+year: 2027
+venue:
+  name: "The Hall on Foster"
+  detail: "behind the Madison-Morgan Cultural Center (MMCC)"
+  city: "Madison"
+  state: "Georgia"
+
+classes:
+  - id: country-western-thursday
+    title: "Swing & Two Step Lessons"
+    day: "Thursday"
+    frequency: "Every Thursday"
+    time: "7:00 – 8:00 PM"
+    series: "6-week series"
+    price: "$60 per series"
+    starts: "Thursday, January 7, 2027"
+    ends: "Thursday, February 11, 2027"
+    partner: "Come solo or bring a partner"
+    description: >-
+      Our weekly country class is back for 2027. Learn Swing and Two Step
+      you can take straight to the dance floor. Each week builds on the
+      last, so by week six you have a whole dance. Beginners are welcome.
+
+  - id: line-dancing-thursday
+    title: "Country Line Dancing Lessons"
+    day: "Thursday"
+    frequency: "Every Thursday"
+    time: "8:00 – 9:00 PM"
+    series: "6-week series"
+    price: "$60 per series"
+    starts: "Thursday, January 7, 2027"
+    ends: "Thursday, February 11, 2027"
+    partner: "No partner needed"
+    description: >-
+      Country line dances, taught step by step. Everybody dances the same
+      steps side by side, so there's no partner to find. Beginners are welcome.
+
+workshops:
+  - id: country-western-workshop
+    title: "Swing & Two Step Workshop"
+    length: "4 hours"
+    day: "Saturday"
+    date: ""
+    time: ""
+    price: ""
+    description: >-
+      Four hours of country dancing in one Saturday. We start from the
+      first step of Swing and Two Step, so it works as a crash course if
+      you're brand new and as a deep dive if you're already in the
+      Thursday series.

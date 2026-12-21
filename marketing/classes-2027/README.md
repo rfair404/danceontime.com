@@ -1,0 +1,56 @@
+# 2027 Thursday classes: schedule, poster and social
+
+Everything for the Thursday classes that start January 7, 2027. **All drafts: nothing has been posted, printed or sent.**
+
+| File | Use |
+|------|-----|
+| `_data/classes.yml`, `schedule.md` (repo root) | The roster and the site's `/schedule/` page |
+| [poster/](poster/) | Window poster: `thursday-classes-letter.pdf` (8.5 x 11in) and `thursday-classes-tabloid.pdf` (11 x 17in), each with 0.125in bleed. Proofs in `poster/proofs/` |
+| [social-posts.md](social-posts.md) | Facebook and Instagram posts with a dated posting calendar |
+| [social/](social/) | `thursday-classes-square.png` (1080 x 1080) and `thursday-classes-story.png` (1080 x 1920) |
+| [mmcc-listings.md](mmcc-listings.md) | Calendar, newsletter and social copy to send to MMCC |
+
+Rebuild after editing `poster/poster.html` or `social/*.html`:
+
+```bash
+./poster/build.sh && ./social/build.sh
+```
+
+Needs `chromium`, `pdftoppm` and Python with Pillow and `qrcode`.
+
+## Roster
+
+| When | Class | Time | Format | Price |
+|------|-------|------|--------|-------|
+| Every Thursday | Swing & Two Step Lessons | 7:00 – 8:00 PM | 6-week series, Jan 7 to Feb 11 | $60 per series |
+| Every Thursday | Country Line Dancing Lessons | 8:00 – 9:00 PM | 6-week series, Jan 7 to Feb 11 | $60 per series |
+| Occasional Saturdays | Swing & Two Step Workshop | 4 hours | One day | not set |
+
+Venue: The Hall on Foster, behind the Madison-Morgan Cultural Center (MMCC), Madison, Georgia.
+
+## Where the facts come from
+
+- Swing at 7:00, line at 8:00, and "The Hall on Foster (behind the MMCC)": Russell, 2026-12-20.
+- One-hour lessons, $60 per 6-week series, both starting Thursday, January 7, 2027, "Swing and Two Step" rather than "Country Swing": Russell, 2026-12-15 and 2026-12-16.
+- Phone 404-954-0429: confirmed by Russell, 2026-12-21. It replaces (706) 431-8290 from the December 15 notes.
+- February 11 as the last night is worked out from six Thursdays in a row with no week off.
+
+## Check before anything goes out
+
+Each of these changes the copy if it is wrong.
+
+- **Contact page.** The live contact page still says 770-401-9039. The fix is commit `2233c75` on `claude/business-card-prompt-ea98df`, not merged yet.
+- **Class name.** The 7:00 class is written "Swing & Two Step". If it is Swing only, drop "& Two Step" in `_data/classes.yml`, the poster, the graphics and the posts.
+- **Each class is its own $60.** A dancer taking both pays $120. No bundle or drop-in price is written.
+- **No week off.** If a Thursday is skipped, the February 11 end date moves.
+- **How people sign up and pay** is written only as "call or text to save your spot".
+- **Joining after week one** is not mentioned. The weekly reminders don't invite new dancers.
+- **No street address** for The Hall on Foster is given anywhere.
+- **The site must ship first.** The poster QR code and every post point to danceontime.com/schedule, which shows the theme's placeholder timetable until this branch is merged.
+- "Come solo or bring a partner" on the 7:00 class assumes partners rotate.
+- The PDFs are RGB. Ask the printer for a proof if the red (`#e5261f`) has to match, and scan the QR code on a printed copy.
+
+## On hold
+
+- Saturday workshop: date, time and price are `[BRACKETS]` in the copy. It shows on the site as "Dates to be announced".
+- Dropped "for now" by Russell: Friday Night Line Dancing, Salsa & Bachata Lessons, Social & Practice Hour, Salsa & Bachata Workshop.
