@@ -43,10 +43,7 @@ party:
   title: "Practice Party"
   date: "Thursday, February 18, 2027"
   time: ""
-  description: >-
-    After six weeks of classes, week seven is a practice party. No new
-    steps that night: just music, the dances you've learned, and a room
-    full of people who learned them with you.
+  description: ""   # Russell to write
 
 workshops:
   - id: country-western-workshop

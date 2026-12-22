@@ -2,59 +2,64 @@
 layout: page
 title: Thursday Night Swing & Line Dancing
 permalink: /thursday-classes/
-description: Six weeks of Swing & Two Step and Country Line Dancing at the MMCC in Madison, Georgia, Thursdays from January 7, 2027, with a practice party in week seven. Beginners welcome.
+description: "" # WRITE: one sentence for search results, about 150 characters
 ---
-
+{% comment %}
+  OUTLINE ONLY. The facts are filled in; the prose is yours.
+  Each "WRITE:" note marks a spot for your words. Notes inside comment tags
+  like this one are never shown on the site, so the page is safe to publish
+  as a bare-facts page until you fill them in. Delete each note as you go.
+{% endcomment %}
 {% assign roster = site.data.classes %}
-**Six weeks of classes, then a party to dance it all.** Starting {{ roster.classes[0].starts }}, Thursday nights at the MMCC are for dancing: Swing & Two Step at 7:00, Country Line Dancing at 8:00, and a practice party in week seven.
 
-Never danced before? Perfect. Both classes start from the first step, and you don't need to bring a partner.
+{% comment %} WRITE: opening. 1 to 3 sentences. What this is and who it's for. {% endcomment %}
 
-<a class="button" href="tel:+14049540429">Call or text 404-954-0429 to save your spot</a>
+<a class="button" href="tel:+14049540429">Call or text 404-954-0429</a>
 
-## Two Classes, One Night
+## The Classes
 
-| Time | Class | Good to know |
-|------|-------|--------------|
+| Time | Class | Partner |
+|------|-------|---------|
 {% for class in roster.classes %}| {{ class.time }} | **{{ class.title | remove: " Lessons" }}** | {{ class.partner }} |
 {% endfor %}
 
-### 7:00 PM: Swing & Two Step
+### Swing & Two Step
 
-Country partner dancing you can take straight to the dance floor. Each week builds on the last, so by week six you have a whole dance, not just a handful of moves. Come solo or bring a partner.
+{% comment %} WRITE: what dancers learn and what the class feels like. {% endcomment %}
 
-### 8:00 PM: Country Line Dancing
+### Country Line Dancing
 
-Everybody dances the same steps side by side, so there's no partner to find and nobody to lead or follow. We teach every dance step by step. Come on your own or bring the whole crew.
+{% comment %} WRITE: what dancers learn and what the class feels like. {% endcomment %}
 
-## Six Weeks, Then a Party
+## The Seven Weeks
 
-| Week | Thursday | What happens |
-|------|----------|--------------|
-| 1 | January 7 | First night. The best week to start |
+| Week | Thursday | |
+|------|----------|--|
+| 1 | January 7 | Class |
 | 2 | January 14 | Class |
 | 3 | January 21 | Class |
 | 4 | January 28 | Class |
 | 5 | February 4 | Class |
-| 6 | February 11 | Last class of the series |
+| 6 | February 11 | Class |
 | 7 | {{ roster.party.date | remove: "Thursday, " | remove: ", 2027" }} | **Practice party** |
 
-### The Week-Seven Practice Party
+### The Practice Party
 
-{{ roster.party.description }}
+{% comment %} WRITE: what the practice party is. Include its time, and whether the series fee covers it. {% endcomment %}
 
 ## The Details
 
-- **Where:** {{ roster.venue.name }}, {{ roster.venue.detail }}, in {{ roster.venue.city }}, {{ roster.venue.state }}
-- **When:** Thursdays, January 7 to February 11, 2027, with the practice party on February 18
-- **Cost:** {{ roster.classes[0].price }}. Each class is its own 6-week series
-- **Who it's for:** All levels. Beginners are welcome at both classes
-- **What to wear:** Comfortable shoes. Boots are welcome
+- **Where:** {{ roster.venue.name }}, {{ roster.venue.detail }}, {{ roster.venue.city }}, {{ roster.venue.state }}
+- **When:** Thursdays, January 7 to February 18, 2027
+- **Cost:** {{ roster.classes[0].price }}, per class
+- **Level:** Beginners welcome
 
-## Save Your Spot
+{% comment %} WRITE: anything else dancers should know (what to wear, parking, joining late). {% endcomment %}
 
-Call or text Russell at [404-954-0429](tel:+14049540429), or email [russ@danceontime.com](mailto:russ@danceontime.com).
+## Sign Up
 
----
+{% comment %} WRITE: how to sign up and pay. {% endcomment %}
 
-Looking for the full roster? See the [class schedule](/schedule/). Want one-on-one help or a wedding first dance? See our [private dance lessons](/classes/).
+[404-954-0429](tel:+14049540429) · [russ@danceontime.com](mailto:russ@danceontime.com)
+
+[Class schedule](/schedule/) · [Private lessons](/classes/)
