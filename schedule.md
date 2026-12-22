@@ -2,13 +2,20 @@
 layout: page
 title: Class Schedule
 permalink: /schedule/
-description: Dance On Time's 2027 group classes in Madison, Georgia. Swing and Two Step at 7:00 and Country Line Dancing at 8:00, every Thursday from January 7.
+description: "" # WRITE: one sentence for search results, about 150 characters
 ---
-
+{% comment %}
+  OUTLINE ONLY. Facts come from _data/classes.yml; the prose is yours.
+  "WRITE:" notes inside comment tags never show on the site. Class, party
+  and workshop descriptions are the blank `description` fields in
+  _data/classes.yml: fill them in there and they appear here.
+{% endcomment %}
 {% assign roster = site.data.classes %}
 # {{ roster.year }} Class Schedule
 
-Thursday nights are a double feature: Swing and Two Step at 7:00, then Country Line Dancing at 8:00. All classes meet at {{ roster.venue.name }}, {{ roster.venue.detail }}, in {{ roster.venue.city }}, {{ roster.venue.state }}. Beginners are welcome at every class.
+{% comment %} WRITE: opening. 1 or 2 sentences. {% endcomment %}
+
+**Where:** {{ roster.venue.name }}, {{ roster.venue.detail }}, {{ roster.venue.city }}, {{ roster.venue.state }}
 
 | Night | Class | Time |
 |-------|-------|------|
@@ -20,36 +27,36 @@ Thursday nights are a double feature: Swing and Two Step at 7:00, then Country L
 
 **{{ class.frequency }}, {{ class.time }}**{% if class.series != "" %} · {{ class.series }}{% endif %}{% if class.price != "" %} · {{ class.price }}{% endif %}
 
-{{ class.description }}
+{% if class.description != "" %}{{ class.description }}{% endif %}
 
 - {{ class.partner }}{% if class.starts != "" %}
-- Starts {{ class.starts }}{% if class.ends != "" %}, six Thursdays through {{ class.ends }}{% endif %}{% endif %}
+- {{ class.starts }}{% if class.ends != "" %} to {{ class.ends }}{% endif %}{% endif %}
 {% endfor %}
 
 ## Week Seven: {{ roster.party.title }}
 
 **{{ roster.party.date }}{% if roster.party.time != "" %}, {{ roster.party.time }}{% endif %}**
 
-{% if roster.party.description != "" %}{{ roster.party.description }} {% endif %}[More about the Thursday classes](/thursday-classes/).
+{% if roster.party.description != "" %}{{ roster.party.description }}{% endif %}
+
+[Thursday classes](/thursday-classes/)
 
 ## Saturday Workshops
 
-On occasional Saturdays we go deeper with a four-hour workshop.
+{% comment %} WRITE: one line on the workshops, if you want one. {% endcomment %}
 
 {% for workshop in roster.workshops %}
 <h3 id="{{ workshop.id }}">{{ workshop.title }}</h3>
 
 **{% if workshop.date != "" %}{{ workshop.date }}{% if workshop.time != "" %}, {{ workshop.time }}{% endif %}{% else %}Dates to be announced{% endif %}** · {{ workshop.length }}{% if workshop.price != "" %} · {{ workshop.price }}{% endif %}
 
-{{ workshop.description }}
+{% if workshop.description != "" %}{{ workshop.description }}{% endif %}
 {% endfor %}
 
----
+## Sign Up
 
-## How to Join
+{% comment %} WRITE: how to sign up and pay. {% endcomment %}
 
-Call or text [404-954-0429](tel:+14049540429) or email [russ@danceontime.com](mailto:russ@danceontime.com) to save your spot. Each class is its own 6-week series.
+[404-954-0429](tel:+14049540429) · [russ@danceontime.com](mailto:russ@danceontime.com)
 
----
-
-Questions about a class? [Contact us](/contact/) anytime. Looking for one-on-one help or a wedding first dance? See our [private dance lessons](/classes/).
+[Private lessons](/classes/) · [Contact](/contact/)

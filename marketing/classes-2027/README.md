@@ -2,6 +2,8 @@
 
 Everything for the Thursday classes that start January 7, 2027. **All drafts: nothing has been posted, printed or sent.**
 
+**The copy is outline only.** Russell writes the prose (his call, 2026-12-22). The pages, posts, listings and one-pager hold the facts and structure, with a `WRITE:` note wherever his words go. Don't fill those in for him.
+
 | File | Use |
 |------|-----|
 | `_data/classes.yml`, `schedule.md` (repo root) | The roster and the site's `/schedule/` page |
@@ -43,7 +45,7 @@ Each of these changes the copy if it is wrong.
 
 - **Contact page.** The live contact page still says 770-401-9039. The fix is commit `2233c75` on `claude/business-card-prompt-ea98df`, not merged yet.
 - **Class name.** The 7:00 class is written "Swing & Two Step". If it is Swing only, drop "& Two Step" in `_data/classes.yml`, the poster, the graphics and the posts.
-- **Practice party.** Russell added it on 2026-12-22 as "a 7th week practice party". February 18 is worked out as the Thursday after week six. Its time, whether it is one party for both classes, and whether the $60 covers it are not stated, so the page gives none of them. The poster, graphics, posts and MMCC one-pager don't mention the party yet.
+- **Practice party.** Russell added it on 2026-12-22 as "a 7th week practice party". February 18 is worked out as the Thursday after week six. Its time, whether it is one party for both classes, and whether the $60 covers it are not stated, so the page gives none of them. The poster and social graphics don't mention the party yet.
 - **Each class is its own $60.** A dancer taking both pays $120. No bundle or drop-in price is written.
 - **No week off.** If a Thursday is skipped, the February 11 end date moves.
 - **How people sign up and pay** is written only as "call or text to save your spot".

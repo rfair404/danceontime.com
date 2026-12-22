@@ -1,74 +1,73 @@
 # MMCC listings: Dance On Time 2027 classes
 
-For MMCC to post on their calendar, newsletter and social pages. Each class has a short listing and a longer description. Fill every `[BRACKET]` before sending (see [README.md](README.md)).
+**Outline only.** The calendar listings are facts and can go to the MMCC as they are. Each `WRITE:` line is a description for Russell to write. Fill every `[BRACKET]` before sending.
 
----
+## Overview (newsletter or a single combined post)
 
-## Overview (for a newsletter or a single combined post)
+- Swing & Two Step: Thursdays, 7:00 – 8:00 PM. Come solo or bring a partner
+- Country Line Dancing: Thursdays, 8:00 – 9:00 PM. No partner needed
+- Six classes: January 7, 14, 21, 28, February 4, 11, 2027
+- Week seven: practice party, Thursday, February 18
+- The Hall on Foster, behind the MMCC, Madison, GA
+- $60 per 6-week series, per class
+- Beginners welcome
+- 404-954-0429 · danceontime.com/schedule · danceontime.com/thursday-classes
 
-**Dance with Dance On Time at MMCC in 2027**
+WRITE:
 
-Dance On Time is back in The Hall on Foster for 2027 with more ways to get on the dance floor. Thursday nights are now a double feature: Swing and Two Step at 7:00, then country line dancing at 8:00. Beginners are welcome at every class, and you don't need to bring a partner.
-
-- **Country Western Dance Lessons:** every Thursday, 7:00 – 8:00 PM
-- **Country Line Dancing Lessons:** every Thursday, 8:00 – 9:00 PM
-- **Saturday Workshops:** occasional four-hour Swing & Two Step workshops, dates to be announced
-
-Each lesson runs as a 6-week series for $60. All classes meet in The Hall on Foster. Details at danceontime.com/schedule or 404-954-0429.
-
----
-
-## Country Western Dance Lessons (Swing and Two Step)
+## Swing & Two Step
 
 **Calendar listing**
 
-- **What:** Country Western Dance Lessons with Dance On Time
-- **When:** Thursdays, 7:00 – 8:00 PM. 6-week series, January 7 to February 11
+- **What:** Swing & Two Step Lessons with Dance On Time
+- **When:** Thursdays, 7:00 – 8:00 PM. 6-week series, January 7 to February 11, 2027
 - **Where:** The Hall on Foster, MMCC
 - **Cost:** $60 for the 6-week series
-- **Who:** Adults, all levels. Beginners welcome. Come solo or bring a partner.
+- **Who:** All levels. Beginners welcome. Come solo or bring a partner
 - **More info:** danceontime.com/schedule · 404-954-0429
 
 **Short description (about 40 words)**
 
-Thursday night country dancing is back at MMCC for 2027. Join Dance On Time at 7:00 PM for a 6-week series in Swing and Two Step, $60. Beginners welcome. Come solo or bring a partner.
+WRITE:
 
 **Full description**
 
-Our Thursday country class returns to The Hall on Foster for 2027. Every Thursday at 7:00 PM, Dance On Time teaches Swing and Two Step, the dances you'll use at every wedding, festival and honky-tonk.
+WRITE:
 
-The class runs as a 6-week series of one-hour lessons for $60. Each week builds on the last, so by week six you have a whole dance, not just a handful of moves. If you've never danced before, week one is the place to start.
-
-Beginners are welcome, and you don't need a partner to join. Boots are welcome too, but any comfortable shoes will do.
-
----
-
-## Country Line Dancing Lessons
+## Country Line Dancing
 
 **Calendar listing**
 
 - **What:** Country Line Dancing Lessons with Dance On Time
-- **When:** Thursdays, 8:00 – 9:00 PM. 6-week series, January 7 to February 11
+- **When:** Thursdays, 8:00 – 9:00 PM. 6-week series, January 7 to February 11, 2027
 - **Where:** The Hall on Foster, MMCC
 - **Cost:** $60 for the 6-week series
-- **Who:** All levels. Beginners welcome. No partner needed.
+- **Who:** All levels. Beginners welcome. No partner needed
 - **More info:** danceontime.com/schedule · 404-954-0429
 
 **Short description (about 40 words)**
 
-New for 2027: country line dancing at MMCC. Every Thursday at 8:00 PM, Dance On Time teaches line dances step by step in a 6-week series, $60. No partner needed, and beginners are welcome. Bring your friends.
+WRITE:
 
 **Full description**
 
-Line dancing comes to The Hall on Foster in 2027. Every Thursday at 8:00 PM, Dance On Time teaches line dances step by step in a 6-week series of one-hour lessons for $60.
+WRITE:
 
-Line dancing is the easiest way onto a dance floor. Everybody dances the same steps side by side, so there's no partner to find and nobody to lead or follow. Come on your own, bring a date, or bring the whole crew.
+## Practice Party
 
-Beginners are welcome. Wear comfortable shoes and come ready to move.
+**Calendar listing**
 
----
+- **What:** Practice Party with Dance On Time
+- **When:** Thursday, February 18, 2027, `[PARTY TIME]`
+- **Where:** The Hall on Foster, MMCC
+- **Cost:** `[PARTY COST]`
+- **More info:** danceontime.com/thursday-classes · 404-954-0429
 
-## Swing & Two Step Workshop
+**Description**
+
+WRITE:
+
+## Swing & Two Step Workshop (on hold)
 
 **Calendar listing**
 
@@ -76,17 +75,8 @@ Beginners are welcome. Wear comfortable shoes and come ready to move.
 - **When:** Saturday, `[WORKSHOP DATE]`, `[WORKSHOP TIME]` (4 hours)
 - **Where:** The Hall on Foster, MMCC
 - **Cost:** `[WORKSHOP PRICE]`
-- **Who:** Adults, all levels. Beginners welcome. Come solo or bring a partner.
 - **More info:** danceontime.com/schedule · 404-954-0429
 
-**Short description (about 40 words)**
+**Description**
 
-One Saturday, four hours of country dancing. Dance On Time's Swing & Two Step Workshop starts from the very first step and keeps building all afternoon. Beginners welcome. Come solo or bring a partner.
-
-**Full description**
-
-Got a wedding, a festival or a night out coming up? Get dance-floor ready in a day. Dance On Time's Swing & Two Step Workshop packs four hours of country dancing into one Saturday at The Hall on Foster.
-
-We start from the first step, so it works as a crash course if you're brand new. If you're already in the Thursday series, it's a chance to slow down, go deeper and get a lot more floor time.
-
-Beginners are welcome, and you don't need a partner to join. Bring water and comfortable shoes. Boots are welcome.
+WRITE:
