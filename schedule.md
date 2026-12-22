@@ -26,6 +26,12 @@ Thursday nights are a double feature: Swing and Two Step at 7:00, then Country L
 - Starts {{ class.starts }}{% if class.ends != "" %}, six Thursdays through {{ class.ends }}{% endif %}{% endif %}
 {% endfor %}
 
+## Week Seven: {{ roster.party.title }}
+
+**{{ roster.party.date }}{% if roster.party.time != "" %}, {{ roster.party.time }}{% endif %}**
+
+{{ roster.party.description }} [More about the Thursday classes](/thursday-classes/).
+
 ## Saturday Workshops
 
 On occasional Saturdays we go deeper with a four-hour workshop.

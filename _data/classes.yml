@@ -38,6 +38,16 @@ classes:
       Country line dances, taught step by step. Everybody dances the same
       steps side by side, so there's no partner to find. Beginners are welcome.
 
+# Week seven: one practice party for both Thursday series.
+party:
+  title: "Practice Party"
+  date: "Thursday, February 18, 2027"
+  time: ""
+  description: >-
+    After six weeks of classes, week seven is a practice party. No new
+    steps that night: just music, the dances you've learned, and a room
+    full of people who learned them with you.
+
 workshops:
   - id: country-western-workshop
     title: "Swing & Two Step Workshop"

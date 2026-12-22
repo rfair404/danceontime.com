@@ -41,7 +41,8 @@ Perfect for couples preparing for their big day!
 ### Weekly Group Classes
 - Swing and Two Step at 7:00 PM and Country Line Dancing at 8:00 PM, every Thursday
 - At The Hall on Foster, behind the Madison-Morgan Cultural Center (MMCC)
-- [See the 2027 class schedule](/schedule/)
+- Six weeks of classes, then a practice party in week seven
+- [About the Thursday classes](/thursday-classes/) · [2027 class schedule](/schedule/)
 
 ## Lesson Locations
 
