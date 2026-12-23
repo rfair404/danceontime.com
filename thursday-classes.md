@@ -29,7 +29,11 @@ description: "" # WRITE: one sentence for search results, about 150 characters
 
 ### Country Line Dancing
 
-{% comment %} WRITE: what dancers learn and what the class feels like. {% endcomment %}
+{% comment %} WRITE: what dancers learn and what the class feels like.
+  Fact on hand if you want it: the Madison, a called line dance from about 1957, is proposed for this class.
+  Details in marketing/classes-2027/line-dance-program/the-madison.md. It is not a country dance.
+  Also proposed: the Electric Slide, Cowboy Motion, Cowboy Boogie, and a 40-count dance to Shania Twain's "Any Man of Mine".
+  Dance list and week plan: marketing/classes-2027/line-dance-program/README.md. {% endcomment %}
 
 ## The Seven Weeks
 

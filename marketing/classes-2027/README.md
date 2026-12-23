@@ -9,6 +9,7 @@ Everything for the Thursday classes that start January 7, 2027. **All drafts: no
 | `_data/classes.yml`, `schedule.md` (repo root) | The roster and the site's `/schedule/` page |
 | `thursday-classes.md` (repo root) | Promo page at `/thursday-classes/`: both classes, the six weeks, and the week-seven practice party |
 | [poster/](poster/) | Window poster: `thursday-classes-letter.pdf` (8.5 x 11in) and `thursday-classes-tabloid.pdf` (11 x 17in), each with 0.125in bleed. Proofs in `poster/proofs/` |
+| [line-dance-program/](line-dance-program/) | Teaching notes for the 8:00 line class: step sheets, history and music for the Electric Slide, Cowboy Motion, Cowboy Boogie, Any Man of Mine and the Madison, plus a proposed week-by-week plan in its README |
 | [social-posts.md](social-posts.md) | Facebook and Instagram posts with a dated posting calendar |
 | [social/](social/) | `thursday-classes-square.png` (1080 x 1080) and `thursday-classes-story.png` (1080 x 1920) |
 | [mmcc-one-page/](mmcc-one-page/) | `mmcc-one-page.pdf`: one printable page to present to the MMCC (classes, details, what we ask of them). Rebuild with `./mmcc-one-page/build.sh` |
