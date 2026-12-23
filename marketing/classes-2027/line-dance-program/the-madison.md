@@ -105,7 +105,7 @@ The line class's week-by-week plan is not written down in the repo, so this is a
 | 6 | February 11 | Jackie Gleason, Birdland, the freeze. First full run to the record |
 | 7 | February 18 | Practice party: the whole room dances it to the record |
 
-The full plan for all five dances is in [README.md](README.md).
+The full plan for all six dances is in [README.md](README.md).
 
 Why it fits: no partner, one wall, no turns to track until week two, and the caller tells dancers what comes next, so beginners are never lost. Swing & Two Step dancers from the 7:00 class can join at the party after one walk-through of the basic.
 

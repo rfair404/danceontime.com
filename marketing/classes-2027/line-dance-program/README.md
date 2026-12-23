@@ -10,6 +10,7 @@ Teaching notes for Country Line Dancing Lessons, Thursdays 8:00 – 9:00 PM, Jan
 | Cowboy Motion | 24 | 4 | [electric-slide-family.md](electric-slide-family.md) |
 | Cowboy Boogie | 24 | 4 | [electric-slide-family.md](electric-slide-family.md) |
 | Any Man of Mine | 40 | 4 | [any-man-of-mine.md](any-man-of-mine.md) |
+| Copperhead Road | 24 | 4 | [copperhead-road.md](copperhead-road.md) |
 | The Madison | 6-count basic plus about ten called figures | 1 | [the-madison.md](the-madison.md) |
 
 ## Week plan (*proposal*)
@@ -23,15 +24,16 @@ One new wall dance at a time, each building on the last, with the Madison runnin
 | 3 | January 21 | Any Man of Mine, sections 1 to 3 | Cowboy Motion | Rifleman, T Time |
 | 4 | January 28 | Any Man of Mine, sections 4 and 5, all four walls | Electric Slide | Big Strong M and Erase It |
 | 5 | February 4 | Cowboy Boogie (hitches and hip bumps) | Any Man of Mine | Basketball, Cleveland Box |
-| 6 | February 11 | Nothing new | All four wall dances | Jackie Gleason, Birdland, freeze. First full run to the record |
-| 7 | February 18 | Practice party | All five | Whole room, to the record |
+| 6 | February 11 | Copperhead Road (vines and hitches already known; turns right) | All four earlier wall dances | Jackie Gleason, Birdland, freeze. First full run to the record |
+| 7 | February 18 | Practice party | All six | Whole room, to the record |
 
 Why this order (from the step counts, not a sourced teaching method):
 
 - The Electric Slide is the shortest and gives the vines, walk back and quarter turn the two cowboy dances reuse.
 - Cowboy Motion adds only toe-heel work and four hip bumps on top of it.
 - Any Man of Mine is longer but has no vines and one turn; splitting it over two weeks keeps week three light.
-- Cowboy Boogie goes last because of the hops and the off-beat hip bumps.
+- Cowboy Boogie comes late because of the hops and the off-beat hip bumps.
+- Copperhead Road is short and reuses the vines and hop-hitches, so it can go last. Week 6 is the heaviest night; see the alternative in its sheet.
 
 ## Decide before week one
 

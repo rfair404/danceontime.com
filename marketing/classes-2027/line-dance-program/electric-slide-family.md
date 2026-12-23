@@ -105,7 +105,7 @@ No tempo figures were found for the country tracks. All three dances are plain 4
 
 No source gave a teaching order, so this comes from the steps: teach the Electric Slide first, because the other two reuse its first eight counts and its turn. Cowboy Motion next (first 12 counts already known), Cowboy Boogie last (hitches and off-beat hip bumps).
 
-The full plan for all five dances is in [README.md](README.md).
+The full plan for all six dances is in [README.md](README.md).
 
 ## Open points
 

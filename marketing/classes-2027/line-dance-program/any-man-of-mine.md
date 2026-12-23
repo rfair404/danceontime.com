@@ -101,7 +101,7 @@ CopperKnob, where most of these sheets live, refuses automated reading, so the "
 
 ## Working it into the six weeks (*proposal*)
 
-Four short patterns, one turn, a song people know. Proposed for weeks 3 and 4, after the Electric Slide and Cowboy Motion: sections 1 to 3 on January 21, sections 4 and 5 and all four walls on January 28, then review through the practice party. The full plan for all five dances is in [README.md](README.md).
+Four short patterns, one turn, a song people know. Proposed for weeks 3 and 4, after the Electric Slide and Cowboy Motion: sections 1 to 3 on January 21, sections 4 and 5 and all four walls on January 28, then review through the practice party. The full plan for all six dances is in [README.md](README.md).
 
 Unlike the Madison, this one is a country dance, so it fits the class as listed.
 
