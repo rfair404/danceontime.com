@@ -29,7 +29,8 @@ description: "" # WRITE: one sentence for search results, about 150 characters
 
 {% if class.description != "" %}{{ class.description }}{% endif %}
 
-- {{ class.partner }}{% if class.starts != "" %}
+- {{ class.partner }}{% if class.dances %}
+- Dances: {{ class.dances | join: ", " }}{% endif %}{% if class.starts != "" %}
 - {{ class.starts }}{% if class.ends != "" %} to {{ class.ends }}{% endif %}{% endif %}
 {% endfor %}
 

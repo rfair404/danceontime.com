@@ -8,6 +8,9 @@
 
 - Swing & Two Step: Thursdays, 7:00 – 8:00 PM. Come solo or bring a partner
 - Country Line Dancing: Thursdays, 8:00 – 9:00 PM. No partner needed
+- Line dances: Electric Slide, Cowboy Motion, Cowboy Boogie, Any Man of Mine (to the Shania Twain song), The Madison (a called line dance from about 1957)
+- The Madison is not named for Madison, Georgia; don't say it is. The Madison and the Electric Slide are not country dances by origin
+- Step sheets and a proposed week plan: [line-dance-program/](line-dance-program/). Tempos and credits there are unverified; don't quote them
 - Six classes: January 7, 14, 21, 28, February 4, 11, 2027
 - Week seven: practice party, Thursday, February 18
 - The Hall on Foster, behind the MMCC, Madison, GA

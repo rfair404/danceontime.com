@@ -32,6 +32,14 @@ classes:
     starts: "Thursday, January 7, 2027"
     ends: "Thursday, February 11, 2027"
     partner: "No partner needed"
+    # Dance list from Russell, 2026-12-22. Teaching notes and a proposed week
+    # plan are in marketing/classes-2027/line-dance-program/.
+    dances:
+      - "Electric Slide"
+      - "Cowboy Motion"
+      - "Cowboy Boogie"
+      - "Any Man of Mine"
+      - "The Madison"
     description: ""   # Russell to write
 
 # Week seven: one practice party for both Thursday series.

@@ -21,6 +21,7 @@ h1 b { font-weight: 400; color: var(--red); }
 .class .time { font-size: 20px; color: var(--coral); }
 .class h2 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 39px; line-height: 1.05; margin: 10px 0 10px; white-space: nowrap; }
 .class p { font-size: 22px; line-height: 1.35; }
+.class .dances { font-size: 18px; margin-top: 8px; color: var(--coral); }
 .foot { text-align: center; font-size: 26px; font-weight: 700; }
 .foot small { display: block; font-size: 19px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--red); margin-bottom: 8px; }
 
@@ -41,5 +42,6 @@ body.story { height: 1920px; padding: 250px 80px 290px; } /* top and bottom kept
 .story .class h2 { font-size: 56px; white-space: normal; }
 .story .class .time { font-size: 24px; }
 .story .class p { font-size: 28px; }
+.story .class .dances { font-size: 24px; margin-top: 10px; }
 .story .foot { margin-top: 40px; font-size: 32px; }
 .story .foot small { font-size: 22px; }

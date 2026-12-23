@@ -6,6 +6,7 @@
 
 - Swing & Two Step: Thursdays, 7:00 – 8:00 PM. Come solo or bring a partner
 - Country Line Dancing: Thursdays, 8:00 – 9:00 PM. No partner needed
+- Line dances: Electric Slide, Cowboy Motion, Cowboy Boogie, Any Man of Mine, The Madison
 - Six classes: January 7, 14, 21, 28, February 4, 11, 2027
 - Week seven: practice party, Thursday, February 18
 - The Hall on Foster, behind the MMCC, Madison, GA
@@ -43,6 +44,7 @@ WRITE:
 - **Where:** The Hall on Foster, MMCC
 - **Cost:** $60 for the 6-week series
 - **Who:** All levels. Beginners welcome. No partner needed
+- **Dances:** Electric Slide, Cowboy Motion, Cowboy Boogie, Any Man of Mine, The Madison
 - **More info:** danceontime.com/schedule · 404-954-0429
 
 **Short description (about 40 words)**

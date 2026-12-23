@@ -29,11 +29,15 @@ description: "" # WRITE: one sentence for search results, about 150 characters
 
 ### Country Line Dancing
 
+{% assign line = roster.classes | where: "id", "line-dancing-thursday" | first %}
+{% for dance in line.dances %}- {{ dance }}
+{% endfor %}
 {% comment %} WRITE: what dancers learn and what the class feels like.
-  Fact on hand if you want it: the Madison, a called line dance from about 1957, is proposed for this class.
-  Details in marketing/classes-2027/line-dance-program/the-madison.md. It is not a country dance.
-  Also proposed: the Electric Slide, Cowboy Motion, Cowboy Boogie, and a 40-count dance to Shania Twain's "Any Man of Mine".
-  Dance list and week plan: marketing/classes-2027/line-dance-program/README.md. {% endcomment %}
+  The dance list above is yours (2026-12-22). Facts on hand:
+  - Any Man of Mine is danced to the Shania Twain song.
+  - The Madison is a called line dance from about 1957. It is not named for Madison, Georgia.
+  - The Madison and the Electric Slide are not country dances by origin; how to word that is your call.
+  Step sheets and a proposed week plan (not confirmed): marketing/classes-2027/line-dance-program/README.md. {% endcomment %}
 
 ## The Seven Weeks
 
