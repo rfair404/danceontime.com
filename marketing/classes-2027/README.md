@@ -9,7 +9,7 @@ Everything for the Thursday classes that start January 7, 2027. **All drafts: no
 | `_data/classes.yml`, `schedule.md` (repo root) | The roster and the site's `/schedule/` page |
 | `thursday-classes.md` (repo root) | Promo page at `/thursday-classes/`: both classes, the six weeks, and the week-seven practice party |
 | [poster/](poster/) | Window poster: `thursday-classes-letter.pdf` (8.5 x 11in) and `thursday-classes-tabloid.pdf` (11 x 17in), each with 0.125in bleed. Proofs in `poster/proofs/` |
-| [line-dance-program/](line-dance-program/) | Teaching notes for the 8:00 line class: step sheets, history and music for the Electric Slide, Cowboy Motion, Cowboy Boogie, Any Man of Mine, Copperhead Road and the Madison, plus a proposed week-by-week plan in its README |
+| [line-dance-program/](line-dance-program/) | Teaching notes for the 8:00 line class: step sheets, history and music for Cowboy Motion, Cowboy Boogie, Any Man of Mine, Copperhead Road and the Madison, plus a proposed week-by-week plan in its README |
 | [social-posts.md](social-posts.md) | Facebook and Instagram posts with a dated posting calendar |
 | [social/](social/) | `thursday-classes-square.png` (1080 x 1080) and `thursday-classes-story.png` (1080 x 1920) |
 | [mmcc-one-page/](mmcc-one-page/) | `mmcc-one-page.pdf`: one printable page to present to the MMCC (classes, details, what we ask of them). Rebuild with `./mmcc-one-page/build.sh` |
@@ -35,7 +35,7 @@ Venue: The Hall on Foster, behind the Madison-Morgan Cultural Center (MMCC), Mad
 
 ## Where the facts come from
 
-- Line dances for the 8:00 class (Electric Slide, Cowboy Motion, Cowboy Boogie, Any Man of Mine, Copperhead Road, The Madison): Russell, 2026-12-22, relayed from the line-dance program session. The dance list is his; the week plan and choice of versions in `line-dance-program/` are proposals he has not confirmed. Customer materials name the dances only.
+- Line dances for the 8:00 class (Cowboy Motion, Cowboy Boogie, Any Man of Mine, Copperhead Road, The Madison): Russell, 2026-12-22; he dropped the Electric Slide on 2026-12-23 in favour of Cowboy Boogie, relayed from the line-dance program session. The dance list is his; the week plan and choice of versions in `line-dance-program/` are proposals he has not confirmed. Customer materials name the dances only.
 - Swing at 7:00, line at 8:00, and "The Hall on Foster (behind the MMCC)": Russell, 2026-12-20.
 - One-hour lessons, $60 per 6-week series, both starting Thursday, January 7, 2027, "Swing and Two Step" rather than "Country Swing": Russell, 2026-12-15 and 2026-12-16.
 - Phone 404-954-0429: confirmed by Russell, 2026-12-21. It replaces (706) 431-8290 from the December 15 notes.

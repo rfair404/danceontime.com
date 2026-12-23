@@ -37,7 +37,7 @@ description: "" # WRITE: one sentence for search results, about 150 characters
   - Any Man of Mine is danced to the Shania Twain song.
   - Copperhead Road is danced to the Steve Earle song (1988). Its lyrics are about moonshining, Vietnam and growing marijuana.
   - The Madison is a called line dance from about 1957. It is not named for Madison, Georgia.
-  - The Madison and the Electric Slide are not country dances by origin; how to word that is your call.
+  - The Madison is not a country dance by origin; how to word that is your call.
   Step sheets and a proposed week plan (not confirmed): marketing/classes-2027/line-dance-program/README.md. {% endcomment %}
 
 ## The Seven Weeks

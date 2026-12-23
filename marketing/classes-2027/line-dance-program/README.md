@@ -6,14 +6,15 @@ Teaching notes for Country Line Dancing Lessons, Thursdays 8:00 – 9:00 PM, Jan
 
 | Dance | Counts | Walls | Sheet |
 |---|---|---|---|
-| Electric Slide | 18 | 4 | [electric-slide-family.md](electric-slide-family.md) |
 | Cowboy Motion | 24 | 4 | [electric-slide-family.md](electric-slide-family.md) |
 | Cowboy Boogie | 24 | 4 | [electric-slide-family.md](electric-slide-family.md) |
 | Any Man of Mine | 40 | 4 | [any-man-of-mine.md](any-man-of-mine.md) |
 | Copperhead Road | 24 | 4 | [copperhead-road.md](copperhead-road.md) |
 | The Madison | 6-count basic plus about ten called figures | 1 | [the-madison.md](the-madison.md) |
 
-## Week plan (*proposal*)
+## Week plan (*proposal*, out of date)
+
+**Russell dropped the Electric Slide on 2026-12-23 ("just use the cowboy boogie").** The plan below was written before that and still opens with it: week 1 needs a new first dance, and the weeks that review the Electric Slide need reworking. The Electric Slide sheet stays in [electric-slide-family.md](electric-slide-family.md) for reference.
 
 One new wall dance at a time, each building on the last, with the Madison running alongside for about ten minutes a night.
 
@@ -39,4 +40,4 @@ Why this order (from the step counts, not a sourced teaching method):
 
 - Which version of each dance: every sheet lists the choices under "Open points".
 - Music and tempo for each dance. Tempos here are automated readings or missing.
-- The Madison and the Electric Slide are not country dances by origin; the class is listed as "Country Line Dancing".
+- The Madison is not a country dance by origin; the class is listed as "Country Line Dancing".
