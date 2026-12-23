@@ -31,6 +31,7 @@ body.square { height: 1080px; padding: 72px 80px 66px; }
 .square .at { margin-top: 10px; }
 .square .art { margin: 4px 0 10px; }
 .square .foot { margin-top: 24px; }
+.square .class .dances { font-size: 16.5px; white-space: nowrap; }
 
 body.story { height: 1920px; padding: 250px 80px 290px; } /* top and bottom kept clear of the app's own buttons */
 .story .frame { inset: 0; border: 0; }

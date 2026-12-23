@@ -35,7 +35,7 @@ Venue: The Hall on Foster, behind the Madison-Morgan Cultural Center (MMCC), Mad
 
 ## Where the facts come from
 
-- Line dances for the 8:00 class (Electric Slide, Cowboy Motion, Cowboy Boogie, Any Man of Mine, The Madison): Russell, 2026-12-22, relayed from the line-dance program session. The dance list is his; the week plan and choice of versions in `line-dance-program/` are proposals he has not confirmed. Customer materials name the dances only.
+- Line dances for the 8:00 class (Electric Slide, Cowboy Motion, Cowboy Boogie, Any Man of Mine, Copperhead Road, The Madison): Russell, 2026-12-22, relayed from the line-dance program session. The dance list is his; the week plan and choice of versions in `line-dance-program/` are proposals he has not confirmed. Customer materials name the dances only.
 - Swing at 7:00, line at 8:00, and "The Hall on Foster (behind the MMCC)": Russell, 2026-12-20.
 - One-hour lessons, $60 per 6-week series, both starting Thursday, January 7, 2027, "Swing and Two Step" rather than "Country Swing": Russell, 2026-12-15 and 2026-12-16.
 - Phone 404-954-0429: confirmed by Russell, 2026-12-21. It replaces (706) 431-8290 from the December 15 notes.
