@@ -2,12 +2,12 @@
 
 Everything for the Thursday classes that start January 7, 2027. **All drafts: nothing has been posted, printed or sent.**
 
-**The copy is a draft in Russell's plain style.** He first asked for outlines only (2026-12-22), then on 2026-12-24 asked for the details filled in, written like him rather than like an AI: short, direct sentences modelled on his own Facebook posts, facts only. A `NEED:` note marks a fact only he has (how people pay, the practice party's time, what he wants from the MMCC, workshop details).
+**The copy is a draft in Russell's plain style.** He first asked for outlines only (2026-12-22), then on 2026-12-24 asked for the details filled in, written like him rather than like an AI: short, direct sentences modelled on his own Facebook posts, facts only. A `NEED:` note marks a fact only he has (how people pay, the Demo / Party Night's time, what he wants from the MMCC, workshop details).
 
 | File | Use |
 |------|-----|
 | `_data/classes.yml`, `schedule.md` (repo root) | The roster and the site's `/schedule/` page |
-| `thursday-classes.md` (repo root) | Promo page at `/thursday-classes/`: both classes, the six weeks, and the week-seven practice party |
+| `thursday-classes.md` (repo root) | Promo page at `/thursday-classes/`: both classes, the six weeks, and the week-seven Demo / Party Night |
 | [poster/](poster/) | Window poster: `thursday-classes-letter.pdf` (8.5 x 11in) and `thursday-classes-tabloid.pdf` (11 x 17in), each with 0.125in bleed. Proofs in `poster/proofs/` |
 | [line-dance-program/](line-dance-program/) | Teaching notes for the 8:00 line class: step sheets, history and music for Cowboy Motion, Cowboy Boogie, Any Man of Mine, Copperhead Road and the Madison, plus a proposed week-by-week plan in its README |
 | [social-posts.md](social-posts.md) | Facebook and Instagram posts with a dated posting calendar |
@@ -27,8 +27,8 @@ Needs `chromium`, `pdftoppm` and Python with Pillow and `qrcode`.
 
 | When | Class | Time | Format | Price |
 |------|-------|------|--------|-------|
-| Every Thursday | Swing & Two Step Lessons | 7:00 – 8:00 PM | 6-week series, Jan 7 to Feb 11 | $60 per series |
-| Every Thursday | Country Line Dancing Lessons | 8:00 – 9:00 PM | 6-week series, Jan 7 to Feb 11 | $60 per series |
+| Every Thursday | Swing & Two Step Lessons | 7:00 – 8:00 PM | 6-week series, Jan 7 to Feb 11 | $120 per series |
+| Every Thursday | Country Line Dancing Lessons | 8:00 – 9:00 PM | 6-week series, Jan 7 to Feb 11 | $120 per series |
 | Occasional Saturdays | Swing & Two Step Workshop | 4 hours | One day | not set |
 
 Venue: The Hall on Foster, behind the Madison-Morgan Cultural Center (MMCC), Madison, Georgia.
@@ -37,7 +37,8 @@ Venue: The Hall on Foster, behind the Madison-Morgan Cultural Center (MMCC), Mad
 
 - Line dances for the 8:00 class (Cowboy Motion, Cowboy Boogie, Any Man of Mine, Copperhead Road, The Madison): Russell, 2026-12-22; he dropped the Electric Slide on 2026-12-23 in favour of Cowboy Boogie, relayed from the line-dance program session. The dance list is his; the week plan and choice of versions in `line-dance-program/` are proposals he has not confirmed. Customer materials name the dances only.
 - Swing at 7:00, line at 8:00, and "The Hall on Foster (behind the MMCC)": Russell, 2026-12-20.
-- One-hour lessons, $60 per 6-week series, both starting Thursday, January 7, 2027, "Swing and Two Step" rather than "Country Swing": Russell, 2026-12-15 and 2026-12-16.
+- Price: $120 per 6-week series (Russell raised it from $60 on 2026-12-24).
+- One-hour lessons, both starting Thursday, January 7, 2027, "Swing and Two Step" rather than "Country Swing": Russell, 2026-12-15 and 2026-12-16.
 - Phone 404-954-0429: confirmed by Russell, 2026-12-21. It replaces (706) 431-8290 from the December 15 notes.
 - February 11 as the last night is worked out from six Thursdays in a row with no week off.
 
@@ -47,8 +48,8 @@ Each of these changes the copy if it is wrong.
 
 - **Contact page.** The live contact page still says 770-401-9039. The fix is commit `2233c75` on `claude/business-card-prompt-ea98df`, not merged yet.
 - **Class name.** The 7:00 class is written "Swing & Two Step". If it is Swing only, drop "& Two Step" in `_data/classes.yml`, the poster, the graphics and the posts.
-- **Practice party.** Russell added it on 2026-12-22 as "a 7th week practice party". February 18 is worked out as the Thursday after week six. Its time, whether it is one party for both classes, and whether the $60 covers it are not stated, so the page gives none of them. The poster and social graphics don't mention the party yet.
-- **Each class is its own $60.** A dancer taking both pays $120. No bundle or drop-in price is written.
+- **Demo / Party Night.** Russell added it on 2026-12-22 as "a 7th week practice party" and renamed it on 2026-12-24: a full line dance demo, a swing demo and social dancing, "tell your friends". February 18 is worked out as the Thursday after week six. Its time, whether it is one party for both classes, and whether the class price covers it are not stated, so the page gives none of them. The poster and social graphics don't mention the party yet.
+- **Both classes for $168.** One class is $120; both together are 40% more, $168 instead of $240 (Russell, 2026-12-24). No drop-in price is written.
 - **No week off.** If a Thursday is skipped, the February 11 end date moves.
 - **How people sign up and pay** is written only as "call or text to save your spot".
 - **Joining after week one** is not mentioned. The weekly reminders don't invite new dancers.

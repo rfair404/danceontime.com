@@ -3,6 +3,8 @@
 # a blank price, series, date, start date or description is simply not shown
 # on the site. Descriptions drafted for Russell 2026-12-24; edit freely.
 year: 2027
+# Both Thursday classes together: 40% more than one class ($120 x 1.4). Russell, 2026-12-24.
+both_price: "$168"
 venue:
   name: "The Hall on Foster"
   detail: "behind the Madison-Morgan Cultural Center (MMCC)"
@@ -16,7 +18,7 @@ classes:
     frequency: "Every Thursday"
     time: "7:00 – 8:00 PM"
     series: "6-week series"
-    price: "$60 per series"
+    price: "$120 per series"
     starts: "Thursday, January 7, 2027"
     ends: "Thursday, February 11, 2027"
     partner: "Come solo or bring a partner"
@@ -28,7 +30,7 @@ classes:
     frequency: "Every Thursday"
     time: "8:00 – 9:00 PM"
     series: "6-week series"
-    price: "$60 per series"
+    price: "$120 per series"
     starts: "Thursday, January 7, 2027"
     ends: "Thursday, February 11, 2027"
     partner: "No partner needed"
@@ -42,12 +44,12 @@ classes:
       - "The Madison"
     description: "Line dancing. Beginners welcome."
 
-# Week seven: one practice party for both Thursday series.
+# Week seven. Was "Practice Party"; renamed by Russell 2026-12-24.
 party:
-  title: "Practice Party"
+  title: "Demo / Party Night"
   date: "Thursday, February 18, 2027"
   time: ""
-  description: "Come dance what you learned in class."
+  description: "Full line dance demo, swing demo, plus social dancing. Tell your friends - come dance with us."
 
 workshops:
   - id: country-western-workshop

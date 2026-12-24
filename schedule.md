@@ -33,6 +33,8 @@ Group classes on Thursday nights in Madison. Beginners welcome.
 - {{ class.starts }}{% if class.ends != "" %} to {{ class.ends }}{% endif %}{% endif %}
 {% endfor %}
 
+{% if roster.both_price != "" %}**Take both classes for {{ roster.both_price }}.**{% endif %}
+
 ## Week Seven: {{ roster.party.title }}
 
 **{{ roster.party.date }}{% if roster.party.time != "" %}, {{ roster.party.time }}{% endif %}**

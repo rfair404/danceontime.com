@@ -11,7 +11,7 @@ description: "Swing & Two Step and Country Line Dancing lessons on Thursday nigh
 {% endcomment %}
 {% assign roster = site.data.classes %}
 
-Come dance with us on Thursday nights in Madison. Swing & Two Step at 7:00, Country Line Dancing at 8:00. Six weeks of classes starting January 7, then a practice party. Beginners welcome.
+Come dance with us on Thursday nights in Madison. Swing & Two Step at 7:00, Country Line Dancing at 8:00. Six weeks of classes starting January 7, then Demo / Party Night. Beginners welcome.
 
 <a class="button" href="tel:+14049540429">Call or text 404-954-0429</a>
 
@@ -50,19 +50,19 @@ No partner needed. Here's what we're learning:
 | 4 | January 28 | Class |
 | 5 | February 4 | Class |
 | 6 | February 11 | Class |
-| 7 | {{ roster.party.date | remove: "Thursday, " | remove: ", 2027" }} | **Practice party** |
+| 7 | {{ roster.party.date | remove: "Thursday, " | remove: ", 2027" }} | **Demo / Party Night** |
 
-### The Practice Party
+### Demo / Party Night
 
-Week seven is the practice party - Thursday, February 18. Come dance what you learned.
+Week seven is Demo / Party Night - Thursday, February 18. Full line dance demo, swing demo, plus social dancing. Tell your friends - come dance with us.
 
-{% comment %} NEED: the party's time, and whether the $60 covers it. {% endcomment %}
+{% comment %} NEED: the party's time, and whether the class price covers it. {% endcomment %}
 
 ## The Details
 
 - **Where:** {{ roster.venue.name }}, {{ roster.venue.detail }}, {{ roster.venue.city }}, {{ roster.venue.state }}
 - **When:** Thursdays, January 7 to February 18, 2027
-- **Cost:** {{ roster.classes[0].price }}, per class
+- **Cost:** {{ roster.classes[0].price }}, per class{% if roster.both_price != "" %}, or {{ roster.both_price }} for both{% endif %}
 - **Level:** Beginners welcome
 
 {% comment %} NEED (optional): what to wear, parking, whether people can join after week one. {% endcomment %}
