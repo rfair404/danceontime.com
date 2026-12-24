@@ -1,8 +1,9 @@
 ---
 layout: page
 title: Thursday Night Swing & Line Dancing
+meta_title: "Swing & Line Dance Classes in Madison, GA | Dance On Time"
 permalink: /thursday-classes/
-description: "Swing & Two Step and Country Line Dancing lessons on Thursday nights at The Hall on Foster in Madison, GA. Six weeks starting January 7, 2027."
+description: "Swing, Two Step and line dance classes Thursday nights in Madison, GA. Six weeks from January 7, 2027. $120 per class, $160 for both. Beginners welcome."
 ---
 {% comment %}
   Drafted for Russell 2026-12-24 in his own plain style; edit freely.
@@ -68,7 +69,7 @@ Week seven is Demo / Party Night - Thursday, February 18. Full line dance demo, 
 
 - **Where:** {{ roster.venue.name }}, {{ roster.venue.detail }}, {{ roster.venue.city }}, {{ roster.venue.state }}
 - **When:** Thursdays, January 7 to February 18, 2027
-- **Cost:** {{ roster.classes[0].price }}, per class{% if roster.both_price != "" %}, or {{ roster.both_price }} for both{% endif %}
+- **Cost:** {{ roster.classes[0].price | remove: " per series" }} per class for the six weeks{% if roster.both_price != "" %}, or {{ roster.both_price }} for both{% endif %}
 - **Level:** Beginners welcome
 
 {% comment %} NEED (optional): what to wear, parking, whether people can join after week one. {% endcomment %}

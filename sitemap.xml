@@ -1,0 +1,14 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- assign docs = site.pages | concat: site.services | concat: site.team | concat: site.waivers -%}
+{%- for doc in docs -%}
+{%- assign ext = doc.url | split: "." | last -%}
+{%- unless doc.noindex or doc.sitemap == false or ext == "xml" or ext == "txt" or ext == "json" or ext == "css" or ext == "js" or doc.url contains "/assets/" or doc.url contains "404" %}
+  <url><loc>{{ doc.url | absolute_url }}</loc></url>
+{%- endunless -%}
+{%- endfor %}
+</urlset>

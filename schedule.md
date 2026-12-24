@@ -1,8 +1,9 @@
 ---
 layout: page
-title: Class Schedule
+title: 2027 Class Schedule
+meta_title: "2027 Dance Class Schedule, Madison GA | Dance On Time"
 permalink: /schedule/
-description: "2027 group dance classes in Madison, GA. Swing & Two Step and Country Line Dancing on Thursday nights at The Hall on Foster."
+description: "Dance On Time's 2027 class schedule in Madison, GA: Thursday night Swing & Two Step, Country Line Dancing and a drop-in practice hour. Dates and prices."
 ---
 {% comment %}
   Facts and descriptions come from _data/classes.yml. Drafted for Russell
@@ -10,8 +11,6 @@ description: "2027 group dance classes in Madison, GA. Swing & Two Step and Coun
   only he has and never show on the site.
 {% endcomment %}
 {% assign roster = site.data.classes %}
-# {{ roster.year }} Class Schedule
-
 Group classes on Thursday nights in Madison. Beginners welcome.
 
 **Where:** {{ roster.venue.name }}, {{ roster.venue.detail }}, {{ roster.venue.city }}, {{ roster.venue.state }}
