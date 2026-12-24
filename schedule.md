@@ -19,7 +19,7 @@ Group classes on Thursday nights in Madison. Beginners welcome.
 | Night | Class | Time |
 |-------|-------|------|
 {% for class in roster.classes %}| {{ class.frequency }} | [{{ class.title }}](#{{ class.id }}) | {{ class.time }} |
-{% endfor %}
+{% endfor %}| {{ roster.practice.frequency }} | [{{ roster.practice.title }}](#practice-hour) | {{ roster.practice.time }} |
 
 {% for class in roster.classes %}
 <h2 id="{{ class.id }}">{{ class.title }}</h2>
@@ -32,6 +32,14 @@ Group classes on Thursday nights in Madison. Beginners welcome.
 - Dances: {{ class.dances | join: ", " }}{% endif %}{% if class.starts != "" %}
 - {{ class.starts }}{% if class.ends != "" %} to {{ class.ends }}{% endif %}{% endif %}
 {% endfor %}
+
+<h2 id="practice-hour">{{ roster.practice.title }}</h2>
+
+**{{ roster.practice.frequency }}, {{ roster.practice.time }}**{% if roster.practice.price != "" %} · {{ roster.practice.price }}{% endif %}
+
+{{ roster.practice.description }}
+
+{% comment %} NEED: what the practice hour costs, and whether it runs on Demo / Party Night. {% endcomment %}
 
 {% if roster.both_price != "" %}**Take both classes for {{ roster.both_price }}.**{% endif %}
 

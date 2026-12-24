@@ -22,6 +22,10 @@ h1 b { font-weight: 400; color: var(--red); }
 .class h2 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 39px; line-height: 1.05; margin: 10px 0 10px; white-space: nowrap; }
 .class p { font-size: 22px; line-height: 1.35; }
 .class .dances { font-size: 18px; margin-top: 8px; color: var(--coral); }
+.practice { margin-top: 18px; border: 3px solid var(--navy); border-radius: 12px; padding: 12px 26px; font-size: 21px; white-space: nowrap; text-align: center; }
+.practice b { font-size: 19px; color: var(--red); margin-right: 0.9em; }
+.story .practice { font-size: 27px; padding: 18px 26px; margin-top: 22px; }
+.story .practice b { font-size: 23px; }
 .foot { text-align: center; font-size: 26px; font-weight: 700; }
 .foot small { display: block; font-size: 19px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--red); margin-bottom: 8px; }
 

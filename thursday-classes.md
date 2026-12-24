@@ -11,7 +11,7 @@ description: "Swing & Two Step and Country Line Dancing lessons on Thursday nigh
 {% endcomment %}
 {% assign roster = site.data.classes %}
 
-Come dance with us on Thursday nights in Madison. Swing & Two Step at 7:00, Country Line Dancing at 8:00. Six weeks of classes starting January 7, then Demo / Party Night. Beginners welcome.
+Come dance with us on Thursday nights in Madison. Swing & Two Step at 7:00, Country Line Dancing at 8:00. Six weeks of classes starting January 7, then Demo / Party Night. Drop-in practice hour every week from 9:00 to 10:00 - DJ'd, songs by request. Beginners welcome.
 
 <a class="button" href="tel:+14049540429">Call or text 404-954-0429</a>
 
@@ -20,7 +20,7 @@ Come dance with us on Thursday nights in Madison. Swing & Two Step at 7:00, Coun
 | Time | Class | Partner |
 |------|-------|---------|
 {% for class in roster.classes %}| {{ class.time }} | **{{ class.title | remove: " Lessons" }}** | {{ class.partner }} |
-{% endfor %}
+{% endfor %}| {{ roster.practice.time }} | **{{ roster.practice.title }}** | {{ roster.practice.description }} |
 
 ### Swing & Two Step
 
@@ -39,6 +39,12 @@ No partner needed. Here's what we're learning:
   - The Madison is a called line dance from about 1957. It is not named for Madison, Georgia.
   - The Madison is not a country dance by origin; how to word that is your call.
   Step sheets and a proposed week plan (not confirmed): marketing/classes-2027/line-dance-program/README.md. {% endcomment %}
+
+### Drop-In Practice Hour
+
+Every Thursday from 9:00 to 10:00, after the classes. DJ'd, songs by request.
+
+{% comment %} NEED: what the practice hour costs, and whether it is open to people not in the classes. {% endcomment %}
 
 ## The Seven Weeks
 

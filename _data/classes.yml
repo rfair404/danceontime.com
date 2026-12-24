@@ -3,8 +3,8 @@
 # a blank price, series, date, start date or description is simply not shown
 # on the site. Descriptions drafted for Russell 2026-12-24; edit freely.
 year: 2027
-# Both Thursday classes together. Russell, 2026-12-24 (first set at $168, then $190).
-both_price: "$190"
+# Both Thursday classes together. Russell, 2026-12-24 (first $168, then $190, then $160: the line class at a third of its price, $40, for anyone taking Swing & Two Step).
+both_price: "$160"
 venue:
   name: "The Hall on Foster"
   detail: "behind the Madison-Morgan Cultural Center (MMCC)"
@@ -43,6 +43,15 @@ classes:
       - "Copperhead Road"
       - "The Madison"
     description: "Line dancing. Beginners welcome."
+
+# Drop-in practice hour after the classes. Russell, 2026-12-24 ("1 DJ's hour and songs by request";
+# 9:00-10:00 confirmed the same day). Price not stated, so none is shown.
+practice:
+  title: "Drop-In Practice Hour"
+  frequency: "Every Thursday"
+  time: "9:00 – 10:00 PM"
+  price: ""
+  description: "DJ'd, songs by request."
 
 # Week seven. Was "Practice Party"; renamed by Russell 2026-12-24.
 party:
