@@ -7,6 +7,7 @@ Everything for the Thursday classes that start January 7, 2027. **All drafts: no
 | File | Use |
 |------|-----|
 | `_data/classes.yml`, `schedule.md` (repo root) | The roster and the site's `/schedule/` page |
+| `facebook-ads.md` | Facebook ad campaign draft: audience, placements, three ads, optional Demo / Party Night flight. Budget left blank |
 | `thursday-classes.md` (repo root) | Promo page at `/thursday-classes/`: both classes, the six weeks, and the week-seven Demo / Party Night |
 | [poster/](poster/) | Window poster: `thursday-classes-letter.pdf` (8.5 x 11in) and `thursday-classes-tabloid.pdf` (11 x 17in), each with 0.125in bleed. Proofs in `poster/proofs/` |
 | [line-dance-program/](line-dance-program/) | Teaching notes for the 8:00 line class: step sheets, history and music for Cowboy Motion, Cowboy Boogie, Any Man of Mine, Copperhead Road and the Madison, plus a proposed week-by-week plan in its README |

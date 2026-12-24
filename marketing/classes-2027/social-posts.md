@@ -1,6 +1,6 @@
 # Social posts: Thursday classes, January 2027
 
-Drafted for Russell 2026-12-24 in his own plain style, modelled on his Dance On Time Facebook posts; edit freely. `NEED:` marks a fact only he has. Nothing here has been posted. Posts 1 and 2 were dated before these were written, so shift them or fold them into post 3.
+Drafted for Russell 2026-12-24 in his own plain style, modelled on his Dance On Time Facebook posts; edit freely. `NEED:` marks a fact only he has. Nothing here has been posted. The calendar was re-dated on 2026-12-24 to run from December 26 through Demo / Party Night. Ads are in [facebook-ads.md](facebook-ads.md).
 
 **Graphics:** [social/thursday-classes-square.png](social/thursday-classes-square.png) for feed posts, [social/thursday-classes-story.png](social/thursday-classes-story.png) for stories.
 
@@ -24,23 +24,43 @@ Drafted for Russell 2026-12-24 in his own plain style, modelled on his Dance On 
 
 ## Posting calendar
 
+Three stretches: the run-up to January 7, the six class weeks, and the run-up to Demo / Party Night.
+
+**Run-up (Dec 26 to Jan 7)**
+
 | # | Date | Post | Where |
 |---|------|------|-------|
-| 1 | Mon, Dec 21 | Announcement | Facebook, Instagram · square graphic |
-| 2 | Sat, Dec 26 | Swing & Two Step | Facebook, Instagram |
-| 3 | Tue, Dec 29 | Country Line Dancing | Facebook, Instagram |
+| 1 | Sat, Dec 26 | Announcement | Facebook, Instagram · square graphic |
+| 2 | Mon, Dec 28 | Swing & Two Step | Facebook, Instagram |
+| 3 | Wed, Dec 30 | Country Line Dancing | Facebook, Instagram |
 | 4 | Fri, Jan 1 | New Year | Facebook, Instagram · story graphic |
-| 5 | Mon, Jan 4 | This Thursday | Facebook, Instagram, community groups |
-| 6 | Wed, Jan 6 | Tomorrow | Facebook · story graphic |
-| 7 | Thu, Jan 7 | Tonight | Facebook · story graphic |
-| 8 | Thursdays, Jan 14 to Feb 11 | Weekly reminder | Facebook, story |
-| 9 | Week of Feb 15 | Demo / Party Night | Facebook, Instagram |
+| 5 | Sat, Jan 2 | Both classes for $160 | Facebook, Instagram · square graphic |
+| 6 | Mon, Jan 4 | This Thursday | Facebook, Instagram, community groups |
+| 7 | Wed, Jan 6 | Tomorrow | Facebook · story graphic |
+| 8 | Thu, Jan 7 | Tonight | Facebook · story graphic |
+
+**Class weeks (Jan 11 to Feb 11), every week**
+
+| # | Day | Post | Where |
+|---|-----|------|-------|
+| 9 | Mondays: Jan 11, 18, 25, Feb 1, 8 | Practice hour | Facebook, Instagram |
+| 10 | Thursdays: Jan 14, 21, 28, Feb 4, 11 | Tonight | Facebook · story graphic |
+
+**Demo / Party Night (Feb 8 to Feb 18)**
+
+| # | Date | Post | Where |
+|---|------|------|-------|
+| 11 | Wed, Feb 10 | Demo / Party Night, save the date | Facebook, Instagram |
+| 12 | Mon, Feb 15 | Demo / Party Night, this Thursday | Facebook, Instagram, community groups |
+| 13 | Wed, Feb 17 | Demo / Party Night, tomorrow | Facebook · story |
+| 14 | Thu, Feb 18 | Demo / Party Night, tonight | Facebook · story |
+
+NEED: whether people can join after week one. If they can, the Monday posts in the class weeks can say so.
 
 ## 1. Announcement
 
-- **When:** Mon, Dec 21
+- **When:** Sat, Dec 26
 - **Where:** Facebook, Instagram · square graphic
-- **Purpose:** Announce both classes and the start date.
 
 hey Morgan County - new dance classes start Thursday, January 7 at The Hall on Foster (behind the MMCC).
 
@@ -55,9 +75,8 @@ danceontime.com/thursday-classes
 
 ## 2. Swing & Two Step
 
-- **When:** Sat, Dec 26
+- **When:** Mon, Dec 28
 - **Where:** Facebook, Instagram
-- **Purpose:** Feature the 7:00 class.
 
 Swing & Two Step lessons start Thursday, January 7 - 7:00 PM at The Hall on Foster in Madison.
 
@@ -67,9 +86,8 @@ Call or text 404-954-0429 to sign up.
 
 ## 3. Country Line Dancing
 
-- **When:** Tue, Dec 29
+- **When:** Wed, Dec 30
 - **Where:** Facebook, Instagram
-- **Purpose:** Feature the 8:00 class.
 
 Country Line Dancing starts Thursday, January 7 - 8:00 PM at The Hall on Foster in Madison.
 
@@ -81,7 +99,6 @@ Six weeks for $120, or $160 if you take both classes. Beginners welcome. Call or
 
 - **When:** Fri, Jan 1
 - **Where:** Facebook, Instagram · story graphic
-- **Purpose:** New Year angle. Classes start in six days.
 
 Happy New Year! Dance classes start THIS Thursday, January 7 at The Hall on Foster.
 
@@ -89,16 +106,27 @@ Swing & Two Step at 7:00, Country Line Dancing at 8:00. Practice hour at 9:00 - 
 
 Call or text 404-954-0429 to sign up.
 
-## 5. This Thursday
+## 5. Both classes for $160
+
+- **When:** Sat, Jan 2
+- **Where:** Facebook, Instagram · square graphic
+
+Take BOTH Thursday classes for $160.
+
+Swing & Two Step at 7:00, then Country Line Dancing at 8:00. One class is $120 - add the second for $40.
+
+Six weeks starting January 7 at The Hall on Foster in Madison. Call or text 404-954-0429 to sign up.
+
+## 6. This Thursday
 
 - **When:** Mon, Jan 4
 - **Where:** Facebook, Instagram, community groups
-- **Purpose:** Three days out. Also a version for Madison / Morgan County groups and Nextdoor.
 
 Come dance with us THIS Thursday at The Hall on Foster!
 
 Swing & Two Step at 7:00 - come solo or bring a partner
 Country Line Dancing at 8:00 - no partner needed
+Drop-in practice hour at 9:00 - DJ'd, songs by request
 
 Six weeks, $120 per class, or $160 for both. Beginners welcome. Call or text 404-954-0429 to sign up.
 
@@ -106,11 +134,10 @@ Six weeks, $120 per class, or $160 for both. Beginners welcome. Call or text 404
 
 hey Morgan County - Dance On Time is starting two classes this Thursday, January 7 at The Hall on Foster (behind the MMCC in Madison). Swing & Two Step at 7:00, Country Line Dancing at 8:00. Practice hour at 9:00 - DJ'd, songs by request. Six weeks, $120 per class or $160 for both. Beginners welcome - no partner needed for line dancing. Call or text Russell at 404-954-0429.
 
-## 6. Tomorrow
+## 7. Tomorrow
 
 - **When:** Wed, Jan 6
 - **Where:** Facebook · story graphic
-- **Purpose:** Day-before reminder.
 
 Classes start TOMORROW at The Hall on Foster in Madison.
 
@@ -118,11 +145,10 @@ Swing & Two Step at 7:00, Country Line Dancing at 8:00. Practice hour at 9:00 - 
 
 Call or text 404-954-0429 to sign up.
 
-## 7. Tonight
+## 8. Tonight (first night)
 
 - **When:** Thu, Jan 7
 - **Where:** Facebook · story graphic
-- **Purpose:** Day-of reminder.
 
 Come dance with us TONIGHT at The Hall on Foster!
 
@@ -132,19 +158,37 @@ Drop-in practice hour at 9:00 - DJ'd, songs by request
 
 Behind the MMCC in Madison. Beginners welcome.
 
-## 8. Weekly reminder
+## 9. Practice hour (every Monday in the class weeks)
 
-- **When:** Thursdays, Jan 14 to Feb 11
-- **Where:** Facebook, story
-- **Purpose:** Reusable Thursday reminder.
-
-Join us for Swing & Two Step + Country Line Dancing tonight at The Hall on Foster in Madison! 7:00 and 8:00.
-
-## 9. Demo / Party Night
-
-- **When:** Week of Feb 15
+- **When:** Mondays: Jan 11, 18, 25, Feb 1, 8
 - **Where:** Facebook, Instagram
-- **Purpose:** Demo / Party Night on Thursday, February 18.
+
+Drop-in practice hour this Thursday at The Hall on Foster in Madison - 9:00 to 10:00.
+
+DJ'd, songs by request. Come dance with us.
+
+NEED: what the practice hour costs.
+
+## 10. Tonight (every Thursday in the class weeks)
+
+- **When:** Thursdays: Jan 14, 21, 28, Feb 4, 11
+- **Where:** Facebook · story graphic
+
+Join us for Swing & Two Step + Country Line Dancing tonight at The Hall on Foster in Madison! 7:00 and 8:00, then practice hour at 9:00 - songs by request.
+
+## 11. Demo / Party Night, save the date
+
+- **When:** Wed, Feb 10
+- **Where:** Facebook, Instagram
+
+Save the date - Demo / Party Night is Thursday, February 18 at The Hall on Foster in Madison.
+
+Full line dance demo, swing demo, plus social dancing. Tell your friends - come dance with us.
+
+## 12. Demo / Party Night, this Thursday
+
+- **When:** Mon, Feb 15
+- **Where:** Facebook, Instagram, community groups
 
 Demo / Party Night this Thursday, February 18 at The Hall on Foster!
 
@@ -152,7 +196,21 @@ Full line dance demo, swing demo, plus social dancing.
 
 Tell your friends - come dance with us.
 
-NEED: the party's time, and whether it's open to people who weren't in the classes.
+## 13. Demo / Party Night, tomorrow
+
+- **When:** Wed, Feb 17
+- **Where:** Facebook · story
+
+Demo / Party Night is TOMORROW at The Hall on Foster in Madison. Line dance demo, swing demo, plus social dancing.
+
+## 14. Demo / Party Night, tonight
+
+- **When:** Thu, Feb 18
+- **Where:** Facebook · story
+
+Come dance with us TONIGHT - Demo / Party Night at The Hall on Foster! Line dance demo, swing demo, plus social dancing.
+
+NEED for posts 11 to 14: the start time, and what it costs for friends who weren't in the classes.
 
 ## Instagram hashtags
 
