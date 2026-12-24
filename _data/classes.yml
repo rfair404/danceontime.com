@@ -3,8 +3,8 @@
 # a blank price, series, date, start date or description is simply not shown
 # on the site. Descriptions drafted for Russell 2026-12-24; edit freely.
 year: 2027
-# Both Thursday classes together: 40% more than one class ($120 x 1.4). Russell, 2026-12-24.
-both_price: "$168"
+# Both Thursday classes together. Russell, 2026-12-24 (first set at $168, then $190).
+both_price: "$190"
 venue:
   name: "The Hall on Foster"
   detail: "behind the Madison-Morgan Cultural Center (MMCC)"

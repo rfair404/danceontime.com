@@ -49,7 +49,7 @@ Each of these changes the copy if it is wrong.
 - **Contact page.** The live contact page still says 770-401-9039. The fix is commit `2233c75` on `claude/business-card-prompt-ea98df`, not merged yet.
 - **Class name.** The 7:00 class is written "Swing & Two Step". If it is Swing only, drop "& Two Step" in `_data/classes.yml`, the poster, the graphics and the posts.
 - **Demo / Party Night.** Russell added it on 2026-12-22 as "a 7th week practice party" and renamed it on 2026-12-24: a full line dance demo, a swing demo and social dancing, "tell your friends". February 18 is worked out as the Thursday after week six. Its time, whether it is one party for both classes, and whether the class price covers it are not stated, so the page gives none of them. The poster and social graphics don't mention the party yet.
-- **Both classes for $168.** One class is $120; both together are 40% more, $168 instead of $240 (Russell, 2026-12-24). No drop-in price is written.
+- **Both classes for $190.** One class is $120; both together are $190 instead of $240 (Russell, 2026-12-24; first set at $168, then raised to $190). No drop-in price is written.
 - **No week off.** If a Thursday is skipped, the February 11 end date moves.
 - **How people sign up and pay** is written only as "call or text to save your spot".
 - **Joining after week one** is not mentioned. The weekly reminders don't invite new dancers.
