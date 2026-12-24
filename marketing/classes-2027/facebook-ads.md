@@ -6,7 +6,7 @@ Draft for Russell, 2026-12-24. Nothing here has been created in Ads Manager, and
 
 - NEED: the budget. None is written here; every budget line is blank.
 - NEED: which ad account to use. The Dance On Time business portfolio had no ad account when checked on 2026-12-23; the only ad account under the login was the personal one.
-- The ads link to danceontime.com/thursday-classes. That page is not live until pull request 12 is merged. Don't start the ads before it is.
+- The ads link to danceontime.com/classes. That page is not live until pull request 12 is merged. Don't start the ads before it is.
 - NEED: whether people can join after week one. If not, the class ads must stop on January 7.
 
 ## Campaign
@@ -42,7 +42,7 @@ Sign-up is by call or text, so the other choice is a calls objective with a "Cal
 
 ## Ads
 
-All three link to `https://www.danceontime.com/thursday-classes/`. Button: Learn more.
+All three link to `https://www.danceontime.com/classes/`. Button: Learn more.
 
 Graphics: [social/thursday-classes-square.png](social/thursday-classes-square.png) for feeds, [social/thursday-classes-story.png](social/thursday-classes-story.png) for Stories.
 

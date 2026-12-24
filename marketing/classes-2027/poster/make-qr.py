@@ -3,7 +3,7 @@ from pathlib import Path
 import qrcode
 import qrcode.image.svg
 
-URL = "https://www.danceontime.com/schedule/"
+URL = "https://www.danceontime.com/classes/"
 
 q = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, border=0, box_size=10)
 q.add_data(URL)

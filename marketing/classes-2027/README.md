@@ -6,9 +6,8 @@ Everything for the Thursday classes that start January 7, 2027. **All drafts: no
 
 | File | Use |
 |------|-----|
-| `_data/classes.yml`, `schedule.md` (repo root) | The roster and the site's `/schedule/` page |
+| `_data/classes.yml`, `classes.md` (repo root) | The roster and the site's one `/classes/` page: Thursday classes, the 2027 schedule and private lessons. `/schedule/` and `/thursday-classes/` redirect to it (merged 2026-12-24) |
 | `facebook-ads.md` | Facebook ad campaign draft: audience, placements, three ads, optional Demo / Party Night flight. Budget left blank |
-| `thursday-classes.md` (repo root) | Promo page at `/thursday-classes/`: both classes, the six weeks, and the week-seven Demo / Party Night |
 | [poster/](poster/) | Window poster: `thursday-classes-letter.pdf` (8.5 x 11in) and `thursday-classes-tabloid.pdf` (11 x 17in), each with 0.125in bleed. Proofs in `poster/proofs/` |
 | [line-dance-program/](line-dance-program/) | Teaching notes for the 8:00 line class: step sheets, history and music for Cowboy Motion, Cowboy Boogie, Any Man of Mine, Copperhead Road and the Madison, plus a proposed week-by-week plan in its README |
 | [social-posts.md](social-posts.md) | Facebook and Instagram posts with a dated posting calendar |
@@ -56,7 +55,7 @@ Each of these changes the copy if it is wrong.
 - **How people sign up and pay** is written only as "call or text to save your spot".
 - **Joining after week one** is not mentioned. The weekly reminders don't invite new dancers.
 - **No street address** for The Hall on Foster is given anywhere.
-- **The site must ship first.** The poster QR code and every post point to danceontime.com/schedule, which shows the theme's placeholder timetable until this branch is merged.
+- **The site must ship first.** The poster QR code and every post point to danceontime.com/classes, which shows the old lessons page until this branch is merged.
 - "Come solo or bring a partner" on the 7:00 class assumes partners rotate.
 - The PDFs are RGB. Ask the printer for a proof if the red (`#e5261f`) has to match, and scan the QR code on a printed copy.
 

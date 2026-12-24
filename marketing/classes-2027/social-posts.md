@@ -20,7 +20,7 @@ Drafted for Russell 2026-12-24 in his own plain style, modelled on his Dance On 
 - Both classes: $160
 - NEED: what the practice hour costs
 - Beginners welcome
-- 404-954-0429 · danceontime.com/schedule · danceontime.com/thursday-classes
+- 404-954-0429 · danceontime.com/classes
 
 ## Posting calendar
 
@@ -71,7 +71,7 @@ Drop-in practice hour at 9:00 - DJ'd, songs by request
 Six weeks, then Demo / Party Night. $120 per class, or $160 for both. Beginners welcome.
 
 Call or text 404-954-0429 to sign up.
-danceontime.com/thursday-classes
+danceontime.com/classes
 
 ## 2. Swing & Two Step
 
@@ -224,9 +224,9 @@ NEED for posts 11 to 14: the start time, and what it costs for friends who weren
 | Country Line Dancing | Thursdays, Jan 7 to Feb 11, 8:00 – 9:00 PM | The Hall on Foster (behind the MMCC), Madison, GA |
 | Demo / Party Night | Thursday, Feb 18 | The Hall on Foster (behind the MMCC), Madison, GA |
 
-**Swing & Two Step:** Swing & Two Step lessons with Russell Fair of Dance On Time. Thursdays from 7:00 to 8:00 PM at The Hall on Foster, January 7 to February 11. Come solo or bring a partner. Beginners welcome. Week seven is Demo / Party Night on Thursday, February 18. $120 for the six weeks, or $160 for both classes. Call or text 404-954-0429 to sign up, or see danceontime.com/thursday-classes.
+**Swing & Two Step:** Swing & Two Step lessons with Russell Fair of Dance On Time. Thursdays from 7:00 to 8:00 PM at The Hall on Foster, January 7 to February 11. Come solo or bring a partner. Beginners welcome. Week seven is Demo / Party Night on Thursday, February 18. $120 for the six weeks, or $160 for both classes. Call or text 404-954-0429 to sign up, or see danceontime.com/classes.
 
-**Country Line Dancing:** Country Line Dancing lessons with Russell Fair of Dance On Time. Thursdays from 8:00 to 9:00 PM at The Hall on Foster, January 7 to February 11. No partner needed. Beginners welcome. We're learning Cowboy Motion, Cowboy Boogie, Any Man of Mine, Copperhead Road and the Madison. Week seven is Demo / Party Night on Thursday, February 18. $120 for the six weeks, or $160 for both classes. Call or text 404-954-0429 to sign up, or see danceontime.com/thursday-classes.
+**Country Line Dancing:** Country Line Dancing lessons with Russell Fair of Dance On Time. Thursdays from 8:00 to 9:00 PM at The Hall on Foster, January 7 to February 11. No partner needed. Beginners welcome. We're learning Cowboy Motion, Cowboy Boogie, Any Man of Mine, Copperhead Road and the Madison. Week seven is Demo / Party Night on Thursday, February 18. $120 for the six weeks, or $160 for both classes. Call or text 404-954-0429 to sign up, or see danceontime.com/classes.
 
 **Demo / Party Night:** Week seven of the Thursday classes is Demo / Party Night. Full line dance demo, swing demo, plus social dancing. Tell your friends - come dance with us.
 

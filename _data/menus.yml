@@ -1,22 +1,19 @@
 main:
-  - name: "Schedule"
-    url: "/schedule/"
+  - name: "Classes"
+    url: "/classes/"
     weight: 1
-  - name: "Thursday Classes"
-    url: "/thursday-classes/"
-    weight: 2
   - name: "Services"
     url: "/services/"
-    weight: 3
+    weight: 2
   - name: "Team"
     url: "/team/"
-    weight: 4
+    weight: 3
   - name: "About"
     url: "/about/"
-    weight: 5
+    weight: 4
   - name: "Contact"
     url: "/contact/"
-    weight: 6
+    weight: 5
 
 footer:
   - name: "Home"
