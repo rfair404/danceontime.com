@@ -2,7 +2,7 @@
 
 Everything for the Thursday classes that start January 7, 2027. **All drafts: nothing has been posted, printed or sent.**
 
-**The copy is outline only.** Russell writes the prose (his call, 2026-12-22). The pages, posts, listings and one-pager hold the facts and structure, with a `WRITE:` note wherever his words go. Don't fill those in for him.
+**The copy is a draft in Russell's plain style.** He first asked for outlines only (2026-12-22), then on 2026-12-24 asked for the details filled in, written like him rather than like an AI: short, direct sentences modelled on his own Facebook posts, facts only. A `NEED:` note marks a fact only he has (how people pay, the practice party's time, what he wants from the MMCC, workshop details).
 
 | File | Use |
 |------|-----|

@@ -2,17 +2,16 @@
 layout: page
 title: Thursday Night Swing & Line Dancing
 permalink: /thursday-classes/
-description: "" # WRITE: one sentence for search results, about 150 characters
+description: "Swing & Two Step and Country Line Dancing lessons on Thursday nights at The Hall on Foster in Madison, GA. Six weeks starting January 7, 2027."
 ---
 {% comment %}
-  OUTLINE ONLY. The facts are filled in; the prose is yours.
-  Each "WRITE:" note marks a spot for your words. Notes inside comment tags
-  like this one are never shown on the site, so the page is safe to publish
-  as a bare-facts page until you fill them in. Delete each note as you go.
+  Drafted for Russell 2026-12-24 in his own plain style; edit freely.
+  "NEED:" notes mark facts only he has. Notes inside comment tags like this
+  one never show on the site.
 {% endcomment %}
 {% assign roster = site.data.classes %}
 
-{% comment %} WRITE: opening. 1 to 3 sentences. What this is and who it's for. {% endcomment %}
+Come dance with us on Thursday nights in Madison. Swing & Two Step at 7:00, Country Line Dancing at 8:00. Six weeks of classes starting January 7, then a practice party. Beginners welcome.
 
 <a class="button" href="tel:+14049540429">Call or text 404-954-0429</a>
 
@@ -25,15 +24,16 @@ description: "" # WRITE: one sentence for search results, about 150 characters
 
 ### Swing & Two Step
 
-{% comment %} WRITE: what dancers learn and what the class feels like. {% endcomment %}
+Partner dancing - Swing and Two Step. Come solo or bring a partner. Beginners welcome.
 
 ### Country Line Dancing
+
+No partner needed. Here's what we're learning:
 
 {% assign line = roster.classes | where: "id", "line-dancing-thursday" | first %}
 {% for dance in line.dances %}- {{ dance }}
 {% endfor %}
-{% comment %} WRITE: what dancers learn and what the class feels like.
-  The dance list above is yours (2026-12-22). Facts on hand:
+{% comment %} The dance list above is yours (2026-12-22). Facts on hand if you want to add any:
   - Any Man of Mine is danced to the Shania Twain song.
   - Copperhead Road is danced to the Steve Earle song (1988). Its lyrics are about moonshining, Vietnam and growing marijuana.
   - The Madison is a called line dance from about 1957. It is not named for Madison, Georgia.
@@ -54,7 +54,9 @@ description: "" # WRITE: one sentence for search results, about 150 characters
 
 ### The Practice Party
 
-{% comment %} WRITE: what the practice party is. Include its time, and whether the series fee covers it. {% endcomment %}
+Week seven is the practice party - Thursday, February 18. Come dance what you learned.
+
+{% comment %} NEED: the party's time, and whether the $60 covers it. {% endcomment %}
 
 ## The Details
 
@@ -63,11 +65,13 @@ description: "" # WRITE: one sentence for search results, about 150 characters
 - **Cost:** {{ roster.classes[0].price }}, per class
 - **Level:** Beginners welcome
 
-{% comment %} WRITE: anything else dancers should know (what to wear, parking, joining late). {% endcomment %}
+{% comment %} NEED (optional): what to wear, parking, whether people can join after week one. {% endcomment %}
 
 ## Sign Up
 
-{% comment %} WRITE: how to sign up and pay. {% endcomment %}
+Call or text Russell to sign up.
+
+{% comment %} NEED: how people pay (at the door, online, cash or card). {% endcomment %}
 
 [404-954-0429](tel:+14049540429) · [russ@danceontime.com](mailto:russ@danceontime.com)
 

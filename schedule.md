@@ -2,18 +2,17 @@
 layout: page
 title: Class Schedule
 permalink: /schedule/
-description: "" # WRITE: one sentence for search results, about 150 characters
+description: "2027 group dance classes in Madison, GA. Swing & Two Step and Country Line Dancing on Thursday nights at The Hall on Foster."
 ---
 {% comment %}
-  OUTLINE ONLY. Facts come from _data/classes.yml; the prose is yours.
-  "WRITE:" notes inside comment tags never show on the site. Class, party
-  and workshop descriptions are the blank `description` fields in
-  _data/classes.yml: fill them in there and they appear here.
+  Facts and descriptions come from _data/classes.yml. Drafted for Russell
+  2026-12-24 in his own plain style; edit freely. "NEED:" notes mark facts
+  only he has and never show on the site.
 {% endcomment %}
 {% assign roster = site.data.classes %}
 # {{ roster.year }} Class Schedule
 
-{% comment %} WRITE: opening. 1 or 2 sentences. {% endcomment %}
+Group classes on Thursday nights in Madison. Beginners welcome.
 
 **Where:** {{ roster.venue.name }}, {{ roster.venue.detail }}, {{ roster.venue.city }}, {{ roster.venue.state }}
 
@@ -44,7 +43,7 @@ description: "" # WRITE: one sentence for search results, about 150 characters
 
 ## Saturday Workshops
 
-{% comment %} WRITE: one line on the workshops, if you want one. {% endcomment %}
+{% comment %} NEED: workshop date, time and price. {% endcomment %}
 
 {% for workshop in roster.workshops %}
 <h3 id="{{ workshop.id }}">{{ workshop.title }}</h3>
@@ -56,7 +55,9 @@ description: "" # WRITE: one sentence for search results, about 150 characters
 
 ## Sign Up
 
-{% comment %} WRITE: how to sign up and pay. {% endcomment %}
+Call or text Russell to sign up.
+
+{% comment %} NEED: how people pay. {% endcomment %}
 
 [404-954-0429](tel:+14049540429) · [russ@danceontime.com](mailto:russ@danceontime.com)
 

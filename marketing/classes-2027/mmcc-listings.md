@@ -1,6 +1,6 @@
 # MMCC listings: Dance On Time 2027 classes
 
-**Outline only.** The calendar listings are facts and can go to the MMCC as they are. Each `WRITE:` line is a description for Russell to write. Fill every `[BRACKET]` before sending.
+Drafted for Russell 2026-12-24 in his own plain style; edit freely. Fill every `[BRACKET]` before sending. Nothing here has been sent.
 
 ## Overview (newsletter or a single combined post)
 
@@ -14,7 +14,7 @@
 - Beginners welcome
 - 404-954-0429 · danceontime.com/schedule · danceontime.com/thursday-classes
 
-WRITE:
+Dance On Time is teaching two classes on Thursday nights at The Hall on Foster, starting January 7. Swing & Two Step is at 7:00 - come solo or bring a partner. Country Line Dancing is at 8:00 - no partner needed. Six weeks of classes, then a practice party on February 18. $60 per class for the six weeks. Beginners welcome. Call or text Russell at 404-954-0429, or see danceontime.com/thursday-classes.
 
 ## Swing & Two Step
 
@@ -29,11 +29,11 @@ WRITE:
 
 **Short description (about 40 words)**
 
-WRITE:
+Learn Swing and Two Step with Russell Fair of Dance On Time. Thursdays at 7:00 PM at The Hall on Foster, six weeks starting January 7. Come solo or bring a partner. Beginners welcome. $60 for the series.
 
 **Full description**
 
-WRITE:
+Swing & Two Step lessons with Russell Fair of Dance On Time. Thursdays from 7:00 to 8:00 PM at The Hall on Foster, January 7 to February 11. Come solo or bring a partner. Beginners welcome. Week seven is a practice party on Thursday, February 18. $60 for the six weeks. Call or text 404-954-0429 to sign up, or see danceontime.com/thursday-classes.
 
 ## Country Line Dancing
 
@@ -49,11 +49,11 @@ WRITE:
 
 **Short description (about 40 words)**
 
-WRITE:
+Country line dancing with Russell Fair of Dance On Time. Thursdays at 8:00 PM at The Hall on Foster, six weeks starting January 7. No partner needed. Beginners welcome. $60 for the series.
 
 **Full description**
 
-WRITE:
+Country Line Dancing lessons with Russell Fair of Dance On Time. Thursdays from 8:00 to 9:00 PM at The Hall on Foster, January 7 to February 11. No partner needed. Beginners welcome. We're learning Cowboy Motion, Cowboy Boogie, Any Man of Mine, Copperhead Road and the Madison. Week seven is a practice party on Thursday, February 18. $60 for the six weeks. Call or text 404-954-0429 to sign up, or see danceontime.com/thursday-classes.
 
 ## Practice Party
 
@@ -67,7 +67,7 @@ WRITE:
 
 **Description**
 
-WRITE:
+Week seven of the Thursday classes is a practice party. Come dance what you learned.
 
 ## Swing & Two Step Workshop (on hold)
 
@@ -81,4 +81,4 @@ WRITE:
 
 **Description**
 
-WRITE:
+NEED: workshop date, time and price before this can be written.
