@@ -57,18 +57,6 @@ Every Thursday from 9:00 to 10:00, after the classes. DJ'd, songs by request.
 
 {% comment %} NEED: what the practice hour costs, whether it is open to people not in the classes, and whether it runs on Demo / Party Night. {% endcomment %}
 
-## The Seven Weeks
-
-| Week | Thursday | |
-|------|----------|--|
-| 1 | January 7 | Class |
-| 2 | January 14 | Class |
-| 3 | January 21 | Class |
-| 4 | January 28 | Class |
-| 5 | February 4 | Class |
-| 6 | February 11 | Class |
-| 7 | {{ roster.party.date | remove: "Thursday, " | remove: ", 2027" }} | **{{ roster.party.title }}** |
-
 <h3 id="demo-party-night">{{ roster.party.title }}</h3>
 
 Week seven is Demo / Party Night - Thursday, February 18. Full line dance demo, swing demo, plus social dancing. Tell your friends - come dance with us.
