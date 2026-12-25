@@ -15,53 +15,34 @@ description: "Swing, Two Step and line dance classes Thursday nights in Madison,
 {% endcomment %}
 {% assign roster = site.data.classes %}
 
-Come dance with us on Thursday nights in Madison. Swing & Two Step at 7:00, Country Line Dancing at 8:00. Six weeks of classes starting January 7, then Demo / Party Night. Drop-in practice hour every week from 9:00 to 10:00 - DJ'd, songs by request. Beginners welcome.
-
-<a class="button" href="tel:+14049540429">Call or text 404-954-0429</a>
+Come dance with us on Thursday nights in Madison. Six weeks of classes starting January 7, then Demo / Party Night. Beginners welcome.
 
 <h2 id="schedule">{{ roster.year }} Class Schedule</h2>
 
-| Night | Time | Class | Partner |
-|-------|------|-------|---------|
-{% for class in roster.classes %}| {{ class.frequency }} | {{ class.time }} | [{{ class.title | remove: " Lessons" }}](#{{ class.id }}) | {{ class.partner }} |
-{% endfor %}| {{ roster.practice.frequency }} | {{ roster.practice.time }} | [{{ roster.practice.title }}](#practice-hour) | {{ roster.practice.description }} |
+{% assign swing = roster.classes | where: "id", "country-western-thursday" | first %}{% assign line = roster.classes | where: "id", "line-dancing-thursday" | first %}
+| Thursdays | Class | |
+|------|-------|--|
+| {{ swing.time }} | **Swing & Two Step** | Partner dancing. {{ swing.partner }}. |
+| {{ line.time }} | **Country Line Dancing** | {{ line.partner }}. We're learning {{ line.dances | join: ", " }}. |
+| {{ roster.practice.time }} | **{{ roster.practice.title }}** | {{ roster.practice.description }} |
 
-- **Where:** {{ roster.venue.name }}, {{ roster.venue.detail }}, {{ roster.venue.city }}, {{ roster.venue.state }}
-- **When:** Thursdays, January 7 to February 18, 2027
-- **Cost:** {{ roster.classes[0].price | remove: " per series" }} per class for the six weeks{% if roster.both_price != "" %}, or {{ roster.both_price }} for both{% endif %}
-- **Level:** Beginners welcome
+- **Where:** {{ roster.venue.name }}, {{ roster.venue.detail }}
+- **Classes:** January 7 to February 11, 2027
+- **{{ roster.party.title }}:** {{ roster.party.date | remove: ", 2027" }}. {{ roster.party.description }}
+- **Cost:** {{ swing.price | remove: " per series" }} per class for the six weeks{% if roster.both_price != "" %}, or {{ roster.both_price }} for both{% endif %}
 
-{% comment %} NEED (optional): what to wear, parking, whether people can join after week one. {% endcomment %}
+<a class="button" href="tel:+14049540429">Call or text 404-954-0429 to sign up</a>
 
-<h3 id="country-western-thursday">Swing & Two Step</h3>
-
-Partner dancing - Swing and Two Step. Come solo or bring a partner. Beginners welcome.
-
-<h3 id="line-dancing-thursday">Country Line Dancing</h3>
-
-No partner needed. Here's what we're learning:
-
-{% assign line = roster.classes | where: "id", "line-dancing-thursday" | first %}
-{% for dance in line.dances %}- {{ dance }}
-{% endfor %}
-{% comment %} The dance list above is yours (2026-12-22). Facts on hand if you want to add any:
+{% comment %} NEED:
+  - how people pay (at the door, online, cash or card)
+  - what the practice hour costs, whether it is open to people not in the classes, and whether it runs on Demo / Party Night
+  - the Demo / Party Night time, and whether the class price covers it
+  - optional: what to wear, parking, whether people can join after week one
+  The dance list is yours (2026-12-22). Facts on hand if you want to add any:
   - Any Man of Mine is danced to the Shania Twain song.
   - Copperhead Road is danced to the Steve Earle song (1988). Its lyrics are about moonshining, Vietnam and growing marijuana.
   - The Madison is a called line dance from about 1957. It is not named for Madison, Georgia.
-  - The Madison is not a country dance by origin; how to word that is your call.
   Step sheets and a proposed week plan (not confirmed): marketing/classes-2027/line-dance-program/README.md. {% endcomment %}
-
-<h3 id="practice-hour">{{ roster.practice.title }}</h3>
-
-Every Thursday from 9:00 to 10:00, after the classes. DJ'd, songs by request.
-
-{% comment %} NEED: what the practice hour costs, whether it is open to people not in the classes, and whether it runs on Demo / Party Night. {% endcomment %}
-
-<h3 id="demo-party-night">{{ roster.party.title }}</h3>
-
-Week seven is Demo / Party Night - Thursday, February 18. Full line dance demo, swing demo, plus social dancing. Tell your friends - come dance with us.
-
-{% comment %} NEED: the party's time, and whether the class price covers it. {% endcomment %}
 
 ## Saturday Workshops
 
@@ -74,14 +55,6 @@ Week seven is Demo / Party Night - Thursday, February 18. Full line dance demo, 
 
 {% if workshop.description != "" %}{{ workshop.description }}{% endif %}
 {% endfor %}
-
-<h2 id="sign-up">Sign Up</h2>
-
-Call or text Russell to sign up.
-
-{% comment %} NEED: how people pay (at the door, online, cash or card). {% endcomment %}
-
-[404-954-0429](tel:+14049540429) · [russ@danceontime.com](mailto:russ@danceontime.com)
 
 ---
 
