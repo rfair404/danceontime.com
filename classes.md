@@ -58,69 +58,16 @@ Come dance with us on Thursday nights in Madison. Six weeks of classes starting 
 
 ---
 
-<h2 id="private-lessons">Private Lessons &amp; Packages</h2>
+<h2 id="private-lessons">Private Lessons</h2>
 
-Learn to dance with confidence. Whether it's your wedding first dance, a special celebration, or personal growth, we offer customized lesson packages tailored to your needs.
+Country Two Step, Waltz, Swing, Salsa and Bachata. In the studio in Madison, or at your home anywhere in Georgia ($50 travel fee).
 
-## What We Teach
+| Lessons | Price |
+|---------|-------|
+| 1-hour private lesson | $75 |
+| Wedding package, 4 lessons | $299 |
+| Wedding package, 6 lessons | $429 |
+| Wedding package, 8 lessons (includes father-of-bride dance and family practice) | $549 |
+| Group lessons | Priced by group size |
 
-### Dance Styles
-- **Country Two Step** - Perfect for country celebrations
-- **Waltz** - Classic elegance and grace
-- **Swing** - High-energy fun and movement
-- **Salsa** - Passion, rhythm, and flair
-- **Bachata** - Romantic and intimate connection
-
-## Lesson Options
-
-### Wedding Packages (Most Popular)
-Perfect for couples preparing for their big day!
-
-- **4-Lesson Package** - $299 (Great for experienced dancers)
-- **6-Lesson Package** - $429 (Our most popular choice)
-- **8-Lesson Package** - $549 (Includes father-of-bride dance + family practice)
-
-[View Full Details →](/services/instruction/)
-
-### Individual Lessons
-- 1-hour private lesson: $75
-- Build confidence at your own pace
-- Perfect for solo dancers or first-timers
-
-### Group Lessons
-- Multiple couples or small groups
-- Custom pricing based on group size
-- Great for family celebrations or bridal parties
-
-## Lesson Locations
-
-### In-Studio
-Madison, Georgia
-- Professional studio with mirrors
-- Climate-controlled
-- Full audio system
-
-### In-Home
-Available throughout Georgia
-- Private, relaxed setting
-- $50 travel fee
-- Same professional instruction
-
-## How to Book
-
-1. **Choose your package** (wedding, individual, or group)
-2. **Select your location** (studio or in-home)
-3. **[Contact us](/contact/)** with your preferred dates and times
-4. **Get started** and build confidence for your celebration!
-
-## What to Expect
-
-- **Personalized coaching** tailored to your pace
-- **Clear, step-by-step instruction** for both lead and follow
-- **Music selection** with your song choice
-- **Choreography** that fits your style and celebration
-- **Confidence building** so you feel amazing on your special day
-
----
-
-**Ready to learn?** [Contact us](/contact/) to book your lessons and get started!
+[Wedding package details](/services/instruction/) · [Contact us](/contact/) to book.
