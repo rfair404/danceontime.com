@@ -56,30 +56,17 @@ Come dance with us on Thursday nights in Madison. Six weeks of classes starting 
   - The Madison is a called line dance from about 1957. It is not named for Madison, Georgia.
   Step sheets and a proposed week plan (not confirmed): marketing/classes-2027/line-dance-program/README.md. {% endcomment %}
 
-## Saturday Workshops
-
-{% comment %} NEED: workshop date, time and price. {% endcomment %}
-
-{% for workshop in roster.workshops %}
-<h3 id="{{ workshop.id }}">{{ workshop.title }}</h3>
-
-**{% if workshop.date != "" %}{{ workshop.date }}{% if workshop.time != "" %}, {{ workshop.time }}{% endif %}{% else %}Dates to be announced{% endif %}** · {{ workshop.length }}{% if workshop.price != "" %} · {{ workshop.price }}{% endif %}
-
-{% if workshop.description != "" %}{{ workshop.description }}{% endif %}
-{% endfor %}
-
 ---
 
 <h2 id="private-lessons">Private Lessons</h2>
 
-Country Two Step, Waltz, Swing, Salsa and Bachata. In the studio in Madison, or at your home anywhere in Georgia ($50 travel fee).
+Multiple styles. In the studio in Madison, or at your home anywhere in Georgia ($50 travel fee).
 
 | Lessons | Price |
 |---------|-------|
 | 1-hour private lesson | $75 |
-| Wedding package, 4 lessons | $299 |
 | Wedding package, 6 lessons | $429 |
-| Wedding package, 8 lessons (includes father-of-bride dance and family practice) | $549 |
 | Group lessons | Priced by group size |
+{: .wide}
 
-[Wedding package details](/services/instruction/) · [Contact us](/contact/) to book.
+[Wedding dance lessons](/services/dance-lessons/) · [Contact us](/contact/) to book.
