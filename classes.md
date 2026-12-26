@@ -20,12 +20,15 @@ Come dance with us on Thursday nights in Madison. Six weeks of classes starting 
 <h2 id="schedule">{{ roster.year }} Class Schedule</h2>
 
 {% assign swing = roster.classes | where: "id", "country-western-thursday" | first %}{% assign line = roster.classes | where: "id", "line-dancing-thursday" | first %}
-| Thursdays | Class | |
-|------|-------|--|
-| {{ swing.time }} | **Swing & Two Step** | Partner dancing. {{ swing.partner }}. |
-| {{ line.time }} | **Country Line Dancing** | {{ line.partner }}. We're learning {{ line.dances | join: ", " }}. |
-| {{ roster.practice.time }} | **{{ roster.practice.title }}** | {{ roster.practice.description }} |
+| Day | Time | Class |
+|-----|------|-------|
+| Thursday | {{ swing.time }} | **Swing & Two Step** |
+| Thursday | {{ line.time }} | **Country Line Dancing** |
+| Thursday | {{ roster.practice.time }} | **{{ roster.practice.title }}** |
+{: .wide}
 
+- **Line dances:** {{ line.dances | join: ", " }}
+- **Practice hour:** {{ roster.practice.description }}
 - **Where:** {{ roster.venue.name }}, {{ roster.venue.detail }}
 - **Classes:** January 7 to February 11, 2027
 - **{{ roster.party.title }}:** {{ roster.party.date | remove: ", 2027" }}. {{ roster.party.description }}
