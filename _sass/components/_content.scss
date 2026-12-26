@@ -91,3 +91,12 @@
     border-left: .25em solid $secondary;
   }
 }
+
+// Roomier table with even columns, e.g. the class schedule. Use {: .wide} after a markdown table.
+.content table.wide {
+  table-layout: fixed;
+  th,
+  td {
+    padding: 14px 12px;
+  }
+}

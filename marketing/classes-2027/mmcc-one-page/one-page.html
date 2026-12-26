@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dance On Time at MMCC: Thursday classes, winter 2027</title>
+<!--
+  One-page summary to hand to the MMCC. US Letter, 0.6in margins, no bleed,
+  so it prints on an office printer. Facts come from _data/classes.yml. Copy drafted for Russell 2026-12-24;
+  edit freely.
+  Build: ./build.sh
+-->
+<style>
+  @font-face { font-family: 'Playfair Display'; font-weight: 400; src: url('../../../assets/fonts/playfair-display.woff2') format('woff2'); }
+  @page { size: 8.5in 11in; margin: 0; }
+  /* Printer friendly: black and grey line art only, no filled backgrounds. */
+  :root { --red: #000; --navy: #000; --coral: #000; --grey: #444; }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-synthesis: none; }
+  body { width: 8.5in; height: 11in; padding: 0.6in 0.7in 0.55in; overflow: hidden; display: flex; flex-direction: column;
+    font-family: Helvetica, Arial, sans-serif; font-size: 10.5pt; line-height: 1.42; color: var(--navy);
+    -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .serif { font-family: 'Playfair Display', serif; font-weight: 400; }
+  .caps { font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; }
+  header { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 0.12in; border-bottom: 1pt solid #000; }
+  .mark { font-size: 20pt; line-height: 1; }
+  .mark b { font-weight: 400; color: var(--red); }
+  header .caps { font-size: 7.5pt; color: var(--grey); }
+  h1 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 29pt; line-height: 1.05; margin-top: 0.24in; }
+  h1 b { font-weight: 400; color: var(--red); }
+  .lead { margin-top: 0.1in; font-size: 11.5pt; max-width: 6.6in; }
+  h2 { font-size: 7.5pt; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--red); margin: 0.24in 0 0.08in; }
+  .classes { display: grid; grid-template-columns: 1fr 1fr; gap: 0.16in; }
+  .class { border: 1pt solid #000; border-radius: 0.07in; padding: 0.16in 0.19in 0.17in; }
+  .class .time { font-size: 7.5pt; color: var(--grey); }
+  .class h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 17pt; line-height: 1.1; margin: 0.05in 0 0.06in; }
+  .class p { font-size: 9.8pt; line-height: 1.4; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; vertical-align: top; padding: 0.055in 0; border-bottom: 0.5pt solid #999; }
+  th { width: 1.25in; font-size: 7.5pt; letter-spacing: 0.18em; text-transform: uppercase; color: var(--grey); padding-top: 0.075in; }
+  .two { display: grid; grid-template-columns: 1.05fr 1fr; column-gap: 0.4in; }
+  ul { list-style: none; }
+  li { padding-left: 0.17in; position: relative; margin-bottom: 0.05in; }
+  li::before { content: ""; position: absolute; left: 0; top: 0.44em; width: 4pt; height: 4pt; border-radius: 50%; border: 0.8pt solid #000; }
+  .blurb { border-left: 1pt solid #000; padding: 0.02in 0 0.02in 0.14in; font-size: 10pt; }
+  footer { margin-top: auto; padding-top: 0.13in; border-top: 0.5pt solid var(--coral); display: flex; justify-content: space-between; align-items: flex-end; }
+  footer .who { font-size: 10pt; }
+  footer .who strong { font-size: 11.5pt; }
+  footer .reach { text-align: right; font-weight: 700; font-size: 10.5pt; }
+  footer small { display: block; font-size: 7pt; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--red); margin-bottom: 0.03in; }
+</style>
+</head>
+<body>
+<header>
+  <p class="mark serif">Dance <b>On</b> Time</p>
+  <p class="caps">For the Madison-Morgan Cultural Center</p>
+</header>
+
+<h1>Thursday Night <b>Dance Classes</b><br>at The Hall on Foster</h1>
+<p class="lead">Two group classes on Thursday nights at The Hall on Foster, starting January 7, 2027. Six weeks of classes, then Demo / Party Night.</p>
+
+<h2>The two classes</h2>
+<div class="classes">
+  <div class="class">
+    <p class="time caps">Thursdays · 7:00 – 8:00 PM</p>
+    <h3>Swing &amp; Two Step</h3>
+    <p>Partner dancing. Come solo or bring a partner.</p>
+  </div>
+  <div class="class">
+    <p class="time caps">Thursdays · 8:00 – 9:00 PM</p>
+    <h3>Country Line Dancing</h3>
+    <p>No partner needed.</p>
+    <p>Dances: Cowboy Motion, Cowboy Boogie, Any Man of Mine, Copperhead Road, The Madison.</p>
+  </div>
+</div>
+
+<h2>The details</h2>
+<table>
+  <tr><th>Dates</th><td>Six Thursdays: January 7, 14, 21 and 28, February 4 and 11, 2027</td></tr>
+  <tr><th>Room</th><td>The Hall on Foster, 7:00 to 10:00 PM</td></tr>
+  <tr><th>Format</th><td>Each class is a 6-week series of one-hour lessons</td></tr>
+  <tr><th>Practice hour</th><td>Drop-in, 9:00 to 10:00 PM each week. DJ'd, songs by request.</td></tr>
+  <tr><th>Cost</th><td>$120 per dancer for one class, $160 for both</td></tr>
+  <tr><th>Who it's for</th><td>All levels. Beginners are welcome at both classes.</td></tr>
+  <tr><th>Instructor</th><td>Russell Fair, Founder and Lead Instructor, Dance On Time</td></tr>
+  <tr><th>Sign-up</th><td>Dancers call or text 404-954-0429, or visit danceontime.com/classes</td></tr>
+  <tr><th>Week seven</th><td>Demo / Party Night, Thursday, February 18, 2027: line dance demo, swing demo and social dancing</td></tr>
+  <tr><th>Still to come</th><td>Four-hour Saturday Swing &amp; Two Step workshops. Dates to be announced.</td></tr>
+</table>
+
+<h2>Ready-to-use listing</h2>
+<p class="blurb">Dance On Time is teaching two classes on Thursday nights at The Hall on Foster, starting January 7. Swing &amp; Two Step is at 7:00 - come solo or bring a partner. Country Line Dancing is at 8:00 - no partner needed. Drop-in practice hour from 9:00 to 10:00 - DJ'd, songs by request. Six weeks of classes, then Demo / Party Night on February 18. $120 per class for the six weeks, or $160 for both. Beginners welcome. Call or text Russell at 404-954-0429, or see danceontime.com/classes.</p>
+
+<!-- NEED: what you'd like from the MMCC. Add it here as:
+<h2>How the MMCC can help</h2>
+<ul>
+  <li>...</li>
+</ul>
+-->
+
+<footer>
+  <p class="who"><strong>Russell Fair</strong><br>Founder &amp; Lead Instructor, Dance On Time</p>
+  <p class="reach"><small>Contact</small>404-954-0429 · russ@danceontime.com · danceontime.com</p>
+</footer>
+</body>
+</html>

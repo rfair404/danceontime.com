@@ -1,0 +1,52 @@
+/* Shared by square.html (1080 x 1080) and story.html (1080 x 1920).
+   Facts come from _data/classes.yml. */
+@font-face { font-family: 'Playfair Display'; font-weight: 400; src: url('../../../assets/fonts/playfair-display.woff2') format('woff2'); }
+:root { --red: #e5261f; --navy: #2f2f41; --coral: #f88379; --grey: #5c5a5a; }
+* { box-sizing: border-box; margin: 0; padding: 0; font-synthesis: none; }
+body { width: 1080px; font-family: Helvetica, Arial, sans-serif; color: var(--navy); background: #fff; overflow: hidden; display: flex; flex-direction: column; }
+.serif { font-family: 'Playfair Display', serif; font-weight: 400; }
+.caps { font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; }
+.dot { display: inline-block; width: 0.32em; height: 0.32em; border-radius: 50%; background: var(--red); vertical-align: middle; margin: 0 0.7em; position: relative; top: -0.08em; }
+.frame { position: absolute; inset: 28px; border: 4px solid var(--red); pointer-events: none; }
+.mark { font-size: 44px; line-height: 1; text-align: center; }
+.mark b { font-weight: 400; color: var(--red); }
+.kicker { font-size: 23px; color: var(--red); text-align: center; }
+h1 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 118px; line-height: 0.98; letter-spacing: -0.01em; text-align: center; white-space: nowrap; }
+h1 b { font-weight: 400; color: var(--red); }
+.at { font-size: 42px; color: var(--grey); text-align: center; }
+.art { flex: 1; min-height: 0; display: flex; justify-content: center; }
+.art img { height: 100%; max-width: 100%; object-fit: contain; }
+.classes { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.class { background: var(--navy); color: #fff; border-radius: 12px; padding: 24px 26px 26px; }
+.class .time { font-size: 20px; color: var(--coral); }
+.class h2 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 39px; line-height: 1.05; margin: 10px 0 10px; white-space: nowrap; }
+.class p { font-size: 22px; line-height: 1.35; }
+.class .dances { font-size: 18px; margin-top: 8px; color: var(--coral); }
+.practice { margin-top: 18px; border: 3px solid var(--navy); border-radius: 12px; padding: 12px 26px; font-size: 21px; white-space: nowrap; text-align: center; }
+.practice b { font-size: 19px; color: var(--red); margin-right: 0.9em; }
+.story .practice { font-size: 27px; padding: 18px 26px; margin-top: 22px; }
+.story .practice b { font-size: 23px; }
+.foot { text-align: center; font-size: 26px; font-weight: 700; }
+.foot small { display: block; font-size: 19px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--red); margin-bottom: 8px; }
+
+body.square { height: 1080px; padding: 72px 80px 66px; }
+.square .kicker { margin-top: 22px; }
+.square h1 { margin-top: 8px; }
+.square .at { margin-top: 10px; }
+.square .art { margin: 4px 0 10px; }
+.square .foot { margin-top: 24px; }
+.square .class .dances { font-size: 16.5px; white-space: nowrap; }
+
+body.story { height: 1920px; padding: 250px 80px 290px; } /* top and bottom kept clear of the app's own buttons */
+.story .frame { inset: 0; border: 0; }
+.story .kicker { margin-top: 36px; }
+.story h1 { margin-top: 14px; font-size: 124px; }
+.story .at { margin-top: 16px; }
+.story .art { margin: 30px 0; }
+.story .classes { grid-template-columns: 1fr; }
+.story .class h2 { font-size: 56px; white-space: normal; }
+.story .class .time { font-size: 24px; }
+.story .class p { font-size: 28px; }
+.story .class .dances { font-size: 24px; margin-top: 10px; }
+.story .foot { margin-top: 40px; font-size: 32px; }
+.story .foot small { font-size: 22px; }

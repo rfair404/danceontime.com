@@ -1,4 +1,7 @@
 main:
+  - name: "Classes"
+    url: "/classes/"
+    weight: 1
   - name: "Services"
     url: "/services/"
     weight: 2
