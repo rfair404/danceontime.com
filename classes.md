@@ -64,7 +64,7 @@ Multiple styles. In the studio in Madison, or at your home anywhere in Georgia (
 
 | Lessons | Price |
 |---------|-------|
-| 1-hour private lesson | $75 |
+| 1-hour private lesson | $100 |
 | Wedding package, 6 lessons | $429 |
 | Group lessons | Priced by group size |
 {: .wide}
