@@ -34,6 +34,15 @@ Come dance with us on Thursday nights in Madison. Six weeks of classes starting 
 - **{{ roster.party.title }}:** {{ roster.party.date | remove: ", 2027" }}. {{ roster.party.description }}
 - **Cost:** {{ swing.price | remove: " per series" }} per class for the six weeks{% if roster.both_price != "" %}, or {{ roster.both_price }} for both{% endif %}
 
+<h3 id="swing">What we work on in Swing & Two Step</h3>
+
+- **Connection.** How you hold your partner and how a lead gets from one of you to the other. Get this right and you move together.
+- **Musical timing.** Hearing the beat and putting your steps on it.
+- **The basic patterns.** The basic step and the turns that make swing feel like swing.
+
+{% comment %} Drafted from Russell's three topics (2026-12-25): connection, musical timing, basic patterns. Edit freely.
+  NEED: which swing it is (East Coast, country swing, other), the count you teach, and the names of the patterns, if you want them on the page. {% endcomment %}
+
 <a class="button" href="tel:+14049540429">Call or text 404-954-0429 to sign up</a>
 
 {% comment %} NEED:
